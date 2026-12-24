@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "SPAppstore apps",
+  "apps": [
+    {
+      "id": "0x00000081",
+      "name": "Sensus Capture",
+      "version": "SF",
+      "versionCode": 1,
+      "summary": "Backs up the NOR flash and eMMC of an IHU-3.0 and copies the backup to USB. Needs 7 GiB free on both.",
+      "author": "sls13n",
+      "url": "packages/0x00000081-SF.vbf",
+      "size": 275922,
+      "sha256": "f1c6cf2129858cd02993795a30c07eac9e791a7799e7d0f9874728b32d429fd4",
+      "ihu": [
+        "3.0"
+      ]
+    }
+  ]
+}
