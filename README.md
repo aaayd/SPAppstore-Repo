@@ -11,5 +11,26 @@ The package is the `.vbf` as its author released it. Installing it needs Homebre
 
 Apps run with full access to the head unit. Install only what you trust.
 
-To make a repository of your own, see the [sample repository](https://github.com/aaayd/SPAppstore-SampleRepo).
+## Add your app
+
+This repository is on by default in Homebrew, so an app in it is listed for everyone. To have yours added, **make a pull request**:
+
+1. Fork this repository and clone your fork.
+2. Get [`repo-tool.py`](https://github.com/aaayd/SPAppstore-SampleRepo/blob/main/repo-tool.py) and add your app, a folder, a zip or a `.vbf`:
+
+   ```sh
+   python repo-tool.py add . path/to/MyApp --version 1.0.0 --author "you" --summary "What it does" --ihu 3.2
+   python repo-tool.py check .
+   ```
+
+   `--ihu` names the versions it works on. Do not edit `spappstore.json` by hand, and do not commit `repo-tool.py`.
+3. Add your app to the table above, with a link to its source and its licence.
+4. Open the pull request. Say what the app does, and which IHU versions you have tried it on in a car.
+
+Only send apps that you made or may pass on. For an update, raise `ApplicationVersion`
+([how](https://github.com/aaayd/SPAppstore-SampleRepo/blob/main/docs/updating-an-app.md)) and make another pull request.
+
+## Your own repository
+
+You do not need a pull request to publish apps: anyone can add your repository by its name. To make one, see the [sample repository](https://github.com/aaayd/SPAppstore-SampleRepo).
 This project is not affiliated with Volvo.
