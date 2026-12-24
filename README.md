@@ -5,9 +5,10 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
+| Doom | 0.1.1 | 3.2 only | id Software / doomgeneric | engine: [doomgeneric](https://github.com/ozkl/doomgeneric) ([GPL 2.0](licenses/doom.txt)), with the shareware WAD; source of the Sensus port to follow |
 | Sensus Capture | SF | 3.0 only | sls13n | [sensus-capture](https://github.com/sls13n/sensus-capture) ([MIT](licenses/sensus-capture.txt)) |
 
-The package is the `.vbf` as its author released it. Installing it needs Homebrew 0.1.16 or later.
+The packages are `.vbf` files as their authors released them. Installing them needs Homebrew 0.1.16 or later.
 
 Apps run with full access to the head unit. Install only what you trust.
 
