@@ -5,11 +5,17 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Doom | 0.1.1 | 3.0, 3.1, 3.2 | id Software / doomgeneric | [SensusDoom](https://github.com/aaayd/SensusDoom) ([GPL 2.0](licenses/doom.txt)), with the shareware WAD |
-| OpenIHU Diagnostics | 0.1.1-beta | 3.0, 3.1, 3.2 | aaayd | [PolyForm Noncommercial](licenses/openihu-diagnostics.txt). Tested with simulated cars only. Tries to read the car with nothing plugged in; not yet proven on a car |
-| SensusAuto | 0.1.0-beta | 3.0, 3.1, 3.2 | aaayd | [Source](sources/SensusAuto-0.1.0-beta.zip) ([GPL 2.0](licenses/sensusauto.txt)). Android Auto on the full screen, by cable or Wi-Fi. Tested with a simulated phone only, never in a car. It has no certificate from Google, so an ordinary phone will probably refuse it |
+| Doom | 0.1.2 | 3.0, 3.2 | id Software / doomgeneric | [SensusDoom](https://github.com/aaayd/SensusDoom) ([GPL 2.0](licenses/doom.txt)), with the shareware WAD |
+| OpenIHU Diagnostics | 0.1.2-beta | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/openihu-diagnostics.txt). Tested with simulated cars only. Tries to read the car with nothing plugged in; not yet proven on a car |
+| SensusAuto | 0.1.0-beta | 3.2 only | aaayd | [Source](sources/SensusAuto-0.1.0-beta.zip) ([GPL 2.0](licenses/sensusauto.txt)). Android Auto on the full screen, by cable or Wi-Fi. Tested with a simulated phone only, never in a car. It has no certificate from Google, so an ordinary phone will probably refuse it |
 | Sensus Capture | SF | 3.0 only | sls13n | [sensus-capture](https://github.com/sls13n/sensus-capture) ([MIT](licenses/sensus-capture.txt)) |
-| Weather | 0.1.1-beta | 3.0, 3.1, 3.2 | aaayd | [PolyForm Noncommercial](licenses/weather.txt). Forecasts for half and full screen. Tested on a PC only, never in a car. Weather data by [Open-Meteo](https://open-meteo.com/) and place names by [GeoNames](https://www.geonames.org/) (both CC BY 4.0), pictures by [Meteocons](https://github.com/basmilius/meteocons) (MIT) |
+| Weather | 0.1.2-beta | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/weather.txt). Forecasts for half and full screen. Tested on a PC only, never in a car. Weather data by [Open-Meteo](https://open-meteo.com/) and place names by [GeoNames](https://www.geonames.org/) (both CC BY 4.0), pictures by [Meteocons](https://github.com/basmilius/meteocons) (MIT) |
+
+**IHU 3.0:** Doom, OpenIHU Diagnostics and Weather are built for its processor from the versions above on, and run on an emulated one. Nobody has
+tried them in a car with a 3.0 yet. Their older versions are for the 3.2 only: they crash on a 3.0. SensusAuto needs a video decoder that the 3.0
+does not have.
+
+**IHU 3.1:** not listed for now. Which processor it has is not known.
 
 The packages are `.vbf` files as their authors released them. Installing them needs Homebrew 0.1.16 or later.
 
@@ -27,7 +33,7 @@ This repository is on by default in Homebrew, so an app in it is listed for ever
    python repo-tool.py check .
    ```
 
-   `--ihu` names the versions it works on. Do not edit `spappstore.json` by hand, and do not commit `repo-tool.py`.
+   `--ihu` names the versions it works on. For 3.0 a native program has to be built for a Cortex-A9: one built for the Cortex-A15 of the 3.2 crashes there. Do not edit `spappstore.json` by hand, and do not commit `repo-tool.py`.
 3. Add your app to the table above, with a link to its source and its licence.
 4. Open the pull request. Say what the app does, and which IHU versions you have tried it on in a car.
 
