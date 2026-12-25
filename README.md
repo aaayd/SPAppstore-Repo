@@ -9,7 +9,7 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 | OpenIHU Diagnostics | 0.1.1-beta, **on the `beta` branch only** | 3.2 only | aaayd | [PolyForm Noncommercial](licenses/openihu-diagnostics.txt). Tested with simulated cars only. Tries to read the car with nothing plugged in; not yet proven on a car |
 | SensusAuto | 0.1.0-beta, **on the `beta` branch only** | 3.2 only | aaayd | [Source](sources/SensusAuto-0.1.0-beta.zip) ([GPL 2.0](licenses/sensusauto.txt)). Android Auto on the full screen, by cable or Wi-Fi. Tested with a simulated phone only, never in a car. It has no certificate from Google, so an ordinary phone will probably refuse it |
 | Sensus Capture | SF | 3.0 only | sls13n | [sensus-capture](https://github.com/sls13n/sensus-capture) ([MIT](licenses/sensus-capture.txt)) |
-| Weather | 0.1.0-beta, **on the `beta` branch only** | 3.2 only | aaayd | [PolyForm Noncommercial](licenses/weather.txt). Forecasts for half and full screen. Tested on a PC only, never in a car. Weather data by [Open-Meteo](https://open-meteo.com/) and place names by [GeoNames](https://www.geonames.org/) (both CC BY 4.0), pictures by [Meteocons](https://github.com/basmilius/meteocons) (MIT) |
+| Weather | 0.1.1-beta, **on the `beta` branch only** | 3.2 only | aaayd | [PolyForm Noncommercial](licenses/weather.txt). Forecasts for half and full screen. Tested on a PC only, never in a car. Weather data by [Open-Meteo](https://open-meteo.com/) and place names by [GeoNames](https://www.geonames.org/) (both CC BY 4.0), pictures by [Meteocons](https://github.com/basmilius/meteocons) (MIT) |
 
 The packages are `.vbf` files as their authors released them. Installing them needs Homebrew 0.1.16 or later.
 
