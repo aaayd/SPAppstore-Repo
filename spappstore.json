@@ -17,6 +17,20 @@
       ]
     },
     {
+      "id": "0x000000D1",
+      "name": "OpenIHU Diagnostics",
+      "version": "0.1.0-beta",
+      "versionCode": 1,
+      "summary": "Beta. Fault codes, live values and reports. Needs a Wi-Fi OBD adapter to read the car.",
+      "author": "aaayd",
+      "url": "packages/0x000000D1-0.1.0-beta.zip",
+      "size": 527957,
+      "sha256": "07c5c2464045eeccc1326207a7d60dad140c668ad5c430031bd3920dc8b973d0",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
       "id": "0x00000081",
       "name": "Sensus Capture",
       "version": "SF",

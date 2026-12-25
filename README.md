@@ -6,6 +6,7 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
 | Doom | 0.1.1 | 3.2 only | id Software / doomgeneric | [SensusDoom](https://github.com/aaayd/SensusDoom) ([GPL 2.0](licenses/doom.txt)), with the shareware WAD |
+| OpenIHU Diagnostics | 0.1.0-beta, **on the `beta` branch only** | 3.2 only | aaayd | [PolyForm Noncommercial](licenses/openihu-diagnostics.txt). Tested with simulated cars only. Reading the car needs a Wi-Fi OBD adapter |
 | Sensus Capture | SF | 3.0 only | sls13n | [sensus-capture](https://github.com/sls13n/sensus-capture) ([MIT](licenses/sensus-capture.txt)) |
 
 The packages are `.vbf` files as their authors released them. Installing them needs Homebrew 0.1.16 or later.
