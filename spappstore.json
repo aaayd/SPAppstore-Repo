@@ -69,6 +69,20 @@
       "ihu": [
         "3.2"
       ]
+    },
+    {
+      "id": "0x000000D3",
+      "name": "Weather",
+      "version": "0.1.0-beta",
+      "versionCode": 1,
+      "summary": "Beta. Weather for half and full screen, from Open-Meteo. Not yet tried in a car.",
+      "author": "aaayd",
+      "url": "packages/0x000000D3-0.1.0-beta.zip",
+      "size": 2336262,
+      "sha256": "87b9eb4c9ac80f77e2cd68534788312cd60942b98f33b55e3a91a7483998f073",
+      "ihu": [
+        "3.2"
+      ]
     }
   ]
 }
