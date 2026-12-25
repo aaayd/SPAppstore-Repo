@@ -19,15 +19,27 @@
     {
       "id": "0x000000D1",
       "name": "OpenIHU Diagnostics",
-      "version": "0.1.0-beta",
-      "versionCode": 1,
-      "summary": "Beta. Fault codes, live values and reports. Needs a Wi-Fi OBD adapter to read the car.",
+      "version": "0.1.1-beta",
+      "versionCode": 2,
+      "summary": "Beta. Fault codes, live values and reports. Tries to read the car with nothing plugged in; not yet proven on a car.",
       "author": "aaayd",
-      "url": "packages/0x000000D1-0.1.0-beta.zip",
-      "size": 527957,
-      "sha256": "07c5c2464045eeccc1326207a7d60dad140c668ad5c430031bd3920dc8b973d0",
+      "url": "packages/0x000000D1-0.1.1-beta.zip",
+      "size": 535708,
+      "sha256": "64c0ae2d5e8cb439fed9d25f736d941d8c6ddef0da46f41578d76d1a008d0a72",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0-beta",
+          "versionCode": 1,
+          "url": "packages/0x000000D1-0.1.0-beta.zip",
+          "size": 527957,
+          "sha256": "07c5c2464045eeccc1326207a7d60dad140c668ad5c430031bd3920dc8b973d0",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     },
     {
