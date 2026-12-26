@@ -43,11 +43,11 @@
     {
       "id": "0x000000D5",
       "name": "RemoteLogger",
-      "version": "0.1.2-beta",
+      "version": "0.1.2",
       "versionCode": 3,
-      "summary": "Beta. Uploads the logs of all homebrew apps, and those on a USB stick, to your own log server, on the internet or at home.",
+      "summary": "Uploads the logs of all homebrew apps, and those on a USB stick, to your own log server, on the internet or at home.",
       "author": "aaayd",
-      "url": "packages/0x000000D5-0.1.2-beta.zip",
+      "url": "packages/0x000000D5-0.1.2.zip",
       "size": 274452,
       "sha256": "82ec96d02ea96cc6cdc987705e430ef6a12e004e80cad1d617048e3b5856bbf8",
       "ihu": [
@@ -96,18 +96,29 @@
     {
       "id": "0x000000D3",
       "name": "Weather",
-      "version": "0.1.3-beta",
-      "versionCode": 4,
-      "summary": "Beta. Weather for half and full screen, from Open-Meteo. Not yet tried in a car.",
+      "version": "0.1.4",
+      "versionCode": 5,
+      "summary": "Weather for half and full screen, from Open-Meteo.",
       "author": "aaayd",
-      "url": "packages/0x000000D3-0.1.3-beta.zip",
-      "size": 2340422,
-      "sha256": "915007d8bc9eac41207dd150ab53629ff0c90cd8113fb3b363ec15b777cdad2a",
+      "url": "packages/0x000000D3-0.1.4.zip",
+      "size": 2387898,
+      "sha256": "4cc60f2379c70b46939c72323fc2541be210a68fe0a22d850a8bb72e44ed34de",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.3-beta",
+          "versionCode": 4,
+          "url": "packages/0x000000D3-0.1.3-beta.zip",
+          "size": 2340422,
+          "sha256": "915007d8bc9eac41207dd150ab53629ff0c90cd8113fb3b363ec15b777cdad2a",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.2-beta",
           "versionCode": 3,
