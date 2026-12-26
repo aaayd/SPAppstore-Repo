@@ -5,6 +5,7 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
+| AAProdigy | 0.1.0-beta | 3.2 only | aaayd / mrmees | [Source](sources/AAProdigy-0.1.0-beta.zip) ([GPL 3.0](licenses/aaprodigy.txt)). [OpenAuto Prodigy](https://github.com/mrmees/openauto-prodigy) for the Sensus: Android Auto on the full screen, by Wi-Fi or cable. Never tried in a car; its protocol part has worked with a real phone over Wi-Fi. Needs a certificate and key from you on a USB stick |
 | Doom | 0.1.2 | 3.0, 3.2 | id Software / doomgeneric | [SensusDoom](https://github.com/aaayd/SensusDoom) ([GPL 2.0](licenses/doom.txt)), with the shareware WAD |
 | Lichess | 1.0.0 | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/lichess.txt). Unofficial client for [Lichess](https://lichess.org): people, its computer, puzzles and TV, a computer that needs no internet, and 1v1 for two people at one screen. Log in with a phone through [this page](https://github.com/aaayd/SensusLichess-login). Name and logo belong to Lichess |
 | OpenIHU Diagnostics | 0.1.2-beta | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/openihu-diagnostics.txt). Tested with simulated cars only. Tries to read the car with nothing plugged in; not yet proven on a car |
@@ -15,7 +16,7 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 | Weather | 0.1.4 | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/weather.txt). Forecasts for half and full screen. Weather data by [Open-Meteo](https://open-meteo.com/) and place names by [GeoNames](https://www.geonames.org/) (both CC BY 4.0), pictures by [Meteocons](https://github.com/basmilius/meteocons) (MIT) |
 
 **IHU 3.0:** Doom, Lichess, OpenIHU Diagnostics and Weather are built for its processor from the versions above on, and run on an emulated one. Nobody has
-tried them in a car with a 3.0 yet. Their older versions are for the 3.2 only: they crash on a 3.0. SensusAuto needs a video decoder that the 3.0
+tried them in a car with a 3.0 yet. Their older versions are for the 3.2 only: they crash on a 3.0. SensusAuto and AAProdigy need a video decoder that the 3.0
 does not have.
 
 **IHU 3.1:** not listed for now. Which processor it has is not known.
