@@ -136,13 +136,13 @@
     {
       "id": "0x000000D4",
       "name": "SensusMirror",
-      "version": "0.2.1-beta",
-      "versionCode": 5,
-      "summary": "Beta. Shows the car's own Android Auto large for a minute, while parked. View only. Open it, wait for Ready, then open Android Auto and stay there for 30 seconds.",
+      "version": "0.2.2-beta",
+      "versionCode": 6,
+      "summary": "Beta, not yet tried in a car: 0.2.1 made the unit restart. Shows the car's own Android Auto large for a minute, parked, view only. Open it, wait for Ready, then open Android Auto.",
       "author": "aaayd",
-      "url": "packages/0x000000D4-0.2.1-beta.vbf",
-      "size": 94650,
-      "sha256": "4b8ffd7d11742ccaed66f73389570c77518d93b0286a41b5037af1bfcef9e2e1",
+      "url": "packages/0x000000D4-0.2.2-beta.vbf",
+      "size": 93288,
+      "sha256": "c30d9882554cbf20696494298cff3340390efb83e6dcf274834d19499dc21e30",
       "ihu": [
         "3.2"
       ],
