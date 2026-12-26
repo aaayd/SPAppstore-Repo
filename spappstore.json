@@ -95,6 +95,20 @@
       ]
     },
     {
+      "id": "0x000000D4",
+      "name": "SensusMirror",
+      "version": "0.1.0-beta",
+      "versionCode": 2,
+      "summary": "Beta, not yet tried in a car. Shows the car's own Android Auto large. View only, no touch. Open it before the phone is connected. Logs go to a USB stick.",
+      "author": "aaayd",
+      "url": "packages/0x000000D4-0.1.0-beta.vbf",
+      "size": 74057,
+      "sha256": "52b23fb44c3e767a422f3d72f03472074f7d340f86d72d03634c0ce8c90e2a48",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000D3",
       "name": "Weather",
       "version": "0.1.2-beta",
