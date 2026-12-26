@@ -97,15 +97,27 @@
     {
       "id": "0x000000D4",
       "name": "SensusMirror",
-      "version": "0.1.0-beta",
-      "versionCode": 2,
-      "summary": "Beta, not yet tried in a car. Shows the car's own Android Auto large. View only, no touch. Open it before the phone is connected. Logs go to a USB stick.",
+      "version": "0.1.1-beta",
+      "versionCode": 3,
+      "summary": "Beta, not yet tried in a car. Shows the car's own Android Auto large. View only, no touch. Open it before the phone is connected. Logs go to a USB stick and the shared log folder.",
       "author": "aaayd",
-      "url": "packages/0x000000D4-0.1.0-beta.vbf",
-      "size": 74057,
-      "sha256": "52b23fb44c3e767a422f3d72f03472074f7d340f86d72d03634c0ce8c90e2a48",
+      "url": "packages/0x000000D4-0.1.1-beta.vbf",
+      "size": 76068,
+      "sha256": "e3105b7564d22411c31910557f65fb0ef7c670addfdbb52fb916c987252c5a77",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0-beta",
+          "versionCode": 2,
+          "url": "packages/0x000000D4-0.1.0-beta.vbf",
+          "size": 74057,
+          "sha256": "52b23fb44c3e767a422f3d72f03472074f7d340f86d72d03634c0ce8c90e2a48",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     },
     {
