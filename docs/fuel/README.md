@@ -2,7 +2,7 @@
 
 Finds premium fuel around the car on the Volvo Sensus head unit (IHU, Windows Embedded Compact 7 with Qt 5.1), and marks **the cheapest** and **the nearest**. It also finds chargers.
 
-**0.1.0-beta. It has not been tried in a car yet.** It is built for software 3.0 and 3.2.
+**0.1.1-beta.** 0.1.0 runs in a car with software 3.2; this version has only been tried on a PC. It is built for software 3.0 and 3.2, nobody has tried it on a 3.0.
 
 > [!CAUTION]
 > Unofficial software can damage the head unit; you use this at your own risk. Do not use it while driving.
@@ -36,11 +36,16 @@ The screens as they run on a PC, with real prices for Perth from FuelWatch. The 
 
 On the map only some stations say which octanes they sell. The others are shown as "Premium not confirmed".
 
-**Adding a key:** put a file `fuel-keys.txt` on a USB stick and plug it in while the app is open:
+**Adding a key** takes one of these. The app tries it at once and says whether it works.
 
-    qld = your-token
-    de = your-key
-    sa = your-token
+* **On the screen:** tap "Prices here need a free key", or open Settings, and type it.
+* **With a USB stick:** save the key, or the whole email it came in, as `fuel-key.txt` on the stick, and plug it in while the app says that it needs one. Any `.txt` with "key" or "token" in its name will do. For several at once, name them:
+
+      qld = your-token
+      de = your-key
+      sa = your-token
+
+![The page that asks for a key](key.png)
 
 The app keeps the keys in its own folder on the unit, where other homebrew apps can read them too. They are never in its log.
 
@@ -50,7 +55,7 @@ The app asks before it goes online. The services get the area looked in, rounded
 
 ## Building
 
-The source is in [`sources/Fuel-0.1.0-beta.zip`](../../sources/Fuel-0.1.0-beta.zip).
+The source is in [`sources/Fuel-0.1.1-beta.zip`](../../sources/Fuel-0.1.1-beta.zip).
 
     pip install ziglang
     python build.py all            the service for the PC, and build/pkg for the unit
@@ -61,5 +66,5 @@ Tests: `tests/test_service.py`, `tests/test_screens.py` (PySide6), and with the 
 
 ## Licences
 
-Made from [Weather for Sensus](https://github.com/aaayd/SensusWeather) by aaayd, and under the same licence: PolyForm Noncommercial 1.0.0, [licence](../../licenses/fuel.txt). All of it: [THIRD-PARTY.md](../../sources/Fuel-0.1.0-beta.zip).
+Made from [Weather for Sensus](https://github.com/aaayd/SensusWeather) by aaayd, and under the same licence: PolyForm Noncommercial 1.0.0, [licence](../../licenses/fuel.txt). All of it: [THIRD-PARTY.md](../../sources/Fuel-0.1.1-beta.zip).
 Required Notice: Copyright (c) 2026 aaayd (https://github.com/aaayd)
