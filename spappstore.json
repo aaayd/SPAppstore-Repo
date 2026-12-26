@@ -30,6 +30,21 @@
       ]
     },
     {
+      "id": "0x000000D9",
+      "name": "Lichess",
+      "version": "0.1.4-beta",
+      "versionCode": 5,
+      "summary": "Unofficial client for Lichess. Beta, not yet tried in a car.",
+      "author": "aaayd",
+      "url": "packages/0x000000D9-0.1.4-beta.zip",
+      "size": 476409,
+      "sha256": "436c9a4fd0bc454b7ddb67f9c3cb28b09e7e299dd11220f8ac55570e8ed99b0a",
+      "ihu": [
+        "3.0",
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000D1",
       "name": "OpenIHU Diagnostics",
       "version": "0.1.2-beta",
