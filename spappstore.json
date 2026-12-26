@@ -5,15 +5,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "1.0.0",
-      "versionCode": 5,
-      "summary": "Android Auto on the full screen. Needs an Android phone, a USB data cable in the car's Android Auto socket, and auto-launch of the car's own Android Auto turned off.",
+      "version": "1.2.0",
+      "versionCode": 9,
+      "summary": "Android Auto on the full screen, by USB data cable, with music and turns on the driver display. Turn off auto-launch of the car's own Android Auto first.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-1.0.0.zip",
-      "size": 328342,
-      "sha256": "51a57da32a8a98a900ea125bf49ced4ac02d48a8402a0e54709d45eec298e10d",
+      "url": "packages/0x000000DA-1.2.0.zip",
+      "size": 390093,
+      "sha256": "98659525531e5aebaf0b9370bd4b5b5039b06b5802b36b421fdf5584f30259f5",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "versionCode": 5,
+          "url": "packages/0x000000DA-1.0.0.zip",
+          "size": 328342,
+          "sha256": "51a57da32a8a98a900ea125bf49ced4ac02d48a8402a0e54709d45eec298e10d",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     },
     {

@@ -5,7 +5,7 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 1.0.0 | 3.2 only | aaayd | [Source](sources/AndroidAutoPlus-1.0.0.zip) ([GPL 3.0](licenses/androidautoplus.txt)). Android Auto on the full screen, by cable or Wi-Fi, made after [OpenAuto Prodigy](https://github.com/mrmees/openauto-prodigy). **You need:** an IHU 3.2 that has the car's own Android Auto, with its auto-launch turned off; an Android phone with Android Auto set up; a USB data cable in the socket the car's own Android Auto uses. No certificate needed: the public one of aasdk is in it. Unofficial, not affiliated with Google |
+| Android Auto+ | 1.2.0 | 3.2 only | aaayd | [Source](sources/AndroidAutoPlus-1.2.0.zip), also on [GitHub](https://github.com/aaayd/SensusAndroidAutoPlus) ([GPL 3.0](licenses/androidautoplus.txt)). Android Auto on the full screen, by cable or Wi-Fi, with the voice button on the steering wheel (hold it) and [music and turns on the driver display](https://github.com/aaayd/SensusAndroidAutoPlus/blob/main/docs/DETAILS.md#the-driver-display), made after [OpenAuto Prodigy](https://github.com/mrmees/openauto-prodigy). **You need:** an IHU 3.2 that has the car's own Android Auto, with its auto-launch turned off; an Android phone with Android Auto set up; a USB data cable in the socket the car's own Android Auto uses. No certificate needed: the public one of aasdk is in it. Unofficial, not affiliated with Google |
 | Doom | 0.1.3 | 3.0, 3.2 | id Software / doomgeneric | [SensusDoom](https://github.com/aaayd/SensusDoom) ([GPL 2.0](licenses/doom.txt)), with the shareware WAD |
 | Lichess | 1.0.0 | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/lichess.txt). Unofficial client for [Lichess](https://lichess.org): people, its computer, puzzles and TV, a computer that needs no internet, and 1v1 for two people at one screen. Log in with a phone through [this page](https://github.com/aaayd/SensusLichess-login). Name and logo belong to Lichess |
 | RemoteLogger | 0.1.2 | 3.0, 3.2 | aaayd | [SensusRemoteLogger](https://github.com/aaayd/SensusRemoteLogger) ([PolyForm Noncommercial](licenses/remotelogger.txt)). Uploads the logs of all homebrew apps, and those on a USB stick, to **your own** log server (tusd), on the internet or in your home network; there is none in it. A server in the home network has not been tried from a car yet |
@@ -16,8 +16,8 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 [`beta` branch](https://github.com/aaayd/SPAppstore-Repo/tree/beta). To see them in Homebrew: **Repositories**, **Branch**, `beta`.
 
 **IHU 3.0:** Doom and Weather (from 0.1.2 on) and Lichess are built for its processor, and run on an emulated one. Nobody has
-tried them in a car with a 3.0 yet. Their older versions are for the 3.2 only: they crash on a 3.0. Android Auto+ needs a video
-decoder that the 3.0 does not have.
+tried them in a car with a 3.0 yet. Their older versions are for the 3.2 only: they crash on a 3.0. Android Auto+ for the 3.0
+and 3.1 is a test, on the `beta` branch only.
 
 **IHU 3.1:** not listed for now. Which processor it has is not known.
 
