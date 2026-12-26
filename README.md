@@ -5,7 +5,7 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 1.0.1-beta | 3.2 only | aaayd | [Source](sources/AndroidAutoPlus-1.0.1-beta.zip), also on [GitHub](https://github.com/aaayd/SensusAndroidAutoPlus) ([GPL 3.0](licenses/androidautoplus.txt)). Android Auto on the full screen, by cable or Wi-Fi, with the voice button on the steering wheel (hold it), made after [OpenAuto Prodigy](https://github.com/mrmees/openauto-prodigy). **You need:** an IHU 3.2 that has the car's own Android Auto, with its auto-launch turned off; an Android phone with Android Auto set up; a USB data cable in the socket the car's own Android Auto uses. No certificate needed: the public one of aasdk is in it. Unofficial, not affiliated with Google |
+| Android Auto+ | 1.1.0-beta | 3.2; 3.0 and 3.1 as a test | aaayd | [Source](sources/AndroidAutoPlus-1.1.0-beta.zip), also on [GitHub](https://github.com/aaayd/SensusAndroidAutoPlus/tree/3.0-test) ([GPL 3.0](licenses/androidautoplus.txt)). Android Auto on the full screen, by cable or Wi-Fi, with the voice button on the steering wheel (hold it), made after [OpenAuto Prodigy](https://github.com/mrmees/openauto-prodigy). **You need:** an IHU that has the car's own Android Auto, with its auto-launch turned off; an Android phone with Android Auto set up; a USB data cable in the socket the car's own Android Auto uses. No certificate needed: the public one of aasdk is in it. Unofficial, not affiliated with Google |
 | Doom | 0.1.2 | 3.0, 3.2 | id Software / doomgeneric | [SensusDoom](https://github.com/aaayd/SensusDoom) ([GPL 2.0](licenses/doom.txt)), with the shareware WAD |
 | Lichess | 1.0.0 | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/lichess.txt). Unofficial client for [Lichess](https://lichess.org): people, its computer, puzzles and TV, a computer that needs no internet, and 1v1 for two people at one screen. Log in with a phone through [this page](https://github.com/aaayd/SensusLichess-login). Name and logo belong to Lichess |
 | OpenIHU Diagnostics | 0.1.2-beta | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/openihu-diagnostics.txt). Tested with simulated cars only. Tries to read the car with nothing plugged in; not yet proven on a car |
@@ -16,10 +16,13 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 | Weather | 0.1.4 | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/weather.txt). Forecasts for half and full screen. Weather data by [Open-Meteo](https://open-meteo.com/) and place names by [GeoNames](https://www.geonames.org/) (both CC BY 4.0), pictures by [Meteocons](https://github.com/basmilius/meteocons) (MIT) |
 
 **IHU 3.0:** Doom, Lichess, OpenIHU Diagnostics and Weather are built for its processor from the versions above on, and run on an emulated one. Nobody has
-tried them in a car with a 3.0 yet. Their older versions are for the 3.2 only: they crash on a 3.0. SensusAuto and Android Auto+ need a video decoder that the 3.0
+tried them in a car with a 3.0 yet. Their older versions are for the 3.2 only: they crash on a 3.0. SensusAuto needs a video decoder that the 3.0
 does not have.
 
-**IHU 3.1:** not listed for now. Which processor it has is not known.
+**Android Auto+ on a 3.0 or 3.1** is a test from 1.1.0-beta on: it has a second video decoder for the 3.0, which is tested on a PC only.
+[What is tested, and where to send the log](https://github.com/aaayd/SensusAndroidAutoPlus/blob/3.0-test/docs/DETAILS.md#the-ihu-30-and-31). Its 1.0.1-beta is for the 3.2 only.
+
+**IHU 3.1:** only Android Auto+ is listed for it, as a test. Which processor it has is not known.
 
 The packages are `.vbf` files as their authors released them. Installing them needs Homebrew 0.1.16 or later.
 
