@@ -6,6 +6,7 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
 | Doom | 0.1.3 | 3.0, 3.2 | id Software / doomgeneric | [SensusDoom](https://github.com/aaayd/SensusDoom) ([GPL 2.0](licenses/doom.txt)), with the shareware WAD |
+| Lichess | 0.1.4 | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/lichess.txt). Unofficial client for [Lichess](https://lichess.org): people, its computer, puzzles and TV, and a computer that needs no internet. Log in with a phone through [this page](https://github.com/aaayd/SensusLichess-login). Name and logo belong to Lichess |
 | RemoteLogger | 0.1.2 | 3.0, 3.2 | aaayd | [SensusRemoteLogger](https://github.com/aaayd/SensusRemoteLogger) ([PolyForm Noncommercial](licenses/remotelogger.txt)). Uploads the logs of all homebrew apps, and those on a USB stick, to **your own** log server (tusd), on the internet or in your home network; there is none in it. A server in the home network has not been tried from a car yet |
 | Sensus Capture | SF | 3.0 only | sls13n | [sensus-capture](https://github.com/sls13n/sensus-capture) ([MIT](licenses/sensus-capture.txt)) |
 | Weather | 0.1.4 | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/weather.txt). Forecasts for half and full screen. Weather data by [Open-Meteo](https://open-meteo.com/) and place names by [GeoNames](https://www.geonames.org/) (both CC BY 4.0), pictures by [Meteocons](https://github.com/basmilius/meteocons) (MIT) |
@@ -13,7 +14,7 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 **Betas:** OpenIHU Diagnostics and SensusAuto (Android Auto, IHU 3.2 only) are not proven in a car yet, so they are only on the
 [`beta` branch](https://github.com/aaayd/SPAppstore-Repo/tree/beta). To see them in Homebrew: **Repositories**, **Branch**, `beta`.
 
-**IHU 3.0:** Doom and Weather are built for its processor from 0.1.2 on, and run on an emulated one. Nobody has
+**IHU 3.0:** Doom and Weather (from 0.1.2 on) and Lichess are built for its processor, and run on an emulated one. Nobody has
 tried them in a car with a 3.0 yet. Their older versions are for the 3.2 only: they crash on a 3.0.
 
 **IHU 3.1:** not listed for now. Which processor it has is not known.

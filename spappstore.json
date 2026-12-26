@@ -41,6 +41,21 @@
       ]
     },
     {
+      "id": "0x000000D9",
+      "name": "Lichess",
+      "version": "0.1.4",
+      "versionCode": 6,
+      "summary": "Unofficial client for Lichess",
+      "author": "aaayd",
+      "url": "packages/0x000000D9-0.1.4.zip",
+      "size": 476400,
+      "sha256": "ffbae95ed47b0cd87428a701037c2a152481d00c8d095f4f28054c377770b8b2",
+      "ihu": [
+        "3.0",
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000D5",
       "name": "RemoteLogger",
       "version": "0.1.2",
