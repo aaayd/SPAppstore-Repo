@@ -5,18 +5,29 @@
     {
       "id": "0x000000D0",
       "name": "Doom",
-      "version": "0.1.2",
-      "versionCode": 3,
+      "version": "0.1.3",
+      "versionCode": 4,
       "summary": "Need we say more",
       "author": "id Software / doomgeneric",
-      "url": "packages/0x000000D0-0.1.2.vbf",
-      "size": 2757698,
-      "sha256": "61db7243f4da4ee19889ea68aae4531dee676a9ec3cdcf1bac6bfcb2ee2a6afa",
+      "url": "packages/0x000000D0-0.1.3.zip",
+      "size": 2022263,
+      "sha256": "25709a935463b65e32168994bcee7711b13b1e68c353d51e5d9fa63e5e38064b",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.2",
+          "versionCode": 3,
+          "url": "packages/0x000000D0-0.1.2.vbf",
+          "size": 2757698,
+          "sha256": "61db7243f4da4ee19889ea68aae4531dee676a9ec3cdcf1bac6bfcb2ee2a6afa",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.1",
           "versionCode": 2,
@@ -46,18 +57,29 @@
     {
       "id": "0x000000D3",
       "name": "Weather",
-      "version": "0.1.2-beta",
-      "versionCode": 3,
+      "version": "0.1.3-beta",
+      "versionCode": 4,
       "summary": "Beta. Weather for half and full screen, from Open-Meteo. Not yet tried in a car.",
       "author": "aaayd",
-      "url": "packages/0x000000D3-0.1.2-beta.zip",
-      "size": 2336473,
-      "sha256": "63c055f5ae085cd1ec5aedc5990ef6b35752c6d89865d957a21d06780cd87cbd",
+      "url": "packages/0x000000D3-0.1.3-beta.zip",
+      "size": 2340422,
+      "sha256": "915007d8bc9eac41207dd150ab53629ff0c90cd8113fb3b363ec15b777cdad2a",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.2-beta",
+          "versionCode": 3,
+          "url": "packages/0x000000D3-0.1.2-beta.zip",
+          "size": 2336473,
+          "sha256": "63c055f5ae085cd1ec5aedc5990ef6b35752c6d89865d957a21d06780cd87cbd",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.1-beta",
           "versionCode": 2,
