@@ -5,7 +5,7 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| AAProdigy | 0.1.0-beta | 3.2 only | aaayd / mrmees | [Source](sources/AAProdigy-0.1.0-beta.zip) ([GPL 3.0](licenses/aaprodigy.txt)). [OpenAuto Prodigy](https://github.com/mrmees/openauto-prodigy) for the Sensus: Android Auto on the full screen, by Wi-Fi or cable. Never tried in a car; its protocol part has worked with a real phone over Wi-Fi. Needs a certificate and key from you on a USB stick |
+| AAProdigy | 0.1.1-beta | 3.2 only | aaayd / mrmees | [Source](sources/AAProdigy-0.1.1-beta.zip) ([GPL 3.0](licenses/aaprodigy.txt)). [OpenAuto Prodigy](https://github.com/mrmees/openauto-prodigy) for the Sensus: Android Auto on the full screen, by Wi-Fi or cable. Never tried in a car; its protocol part has worked with a real phone over Wi-Fi. Ships with the public aasdk head unit certificate, so it works out of the box; you can put your own on a USB stick instead |
 | Doom | 0.1.2 | 3.0, 3.2 | id Software / doomgeneric | [SensusDoom](https://github.com/aaayd/SensusDoom) ([GPL 2.0](licenses/doom.txt)), with the shareware WAD |
 | Lichess | 1.0.0 | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/lichess.txt). Unofficial client for [Lichess](https://lichess.org): people, its computer, puzzles and TV, a computer that needs no internet, and 1v1 for two people at one screen. Log in with a phone through [this page](https://github.com/aaayd/SensusLichess-login). Name and logo belong to Lichess |
 | OpenIHU Diagnostics | 0.1.2-beta | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/openihu-diagnostics.txt). Tested with simulated cars only. Tries to read the car with nothing plugged in; not yet proven on a car |
