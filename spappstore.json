@@ -43,16 +43,29 @@
     {
       "id": "0x000000D9",
       "name": "Lichess",
-      "version": "0.1.4",
-      "versionCode": 6,
+      "version": "1.0.0",
+      "versionCode": 8,
       "summary": "Unofficial client for Lichess",
       "author": "aaayd",
-      "url": "packages/0x000000D9-0.1.4.zip",
-      "size": 476400,
-      "sha256": "ffbae95ed47b0cd87428a701037c2a152481d00c8d095f4f28054c377770b8b2",
+      "url": "packages/0x000000D9-1.0.0.zip",
+      "size": 481062,
+      "sha256": "184d5d4e800179ae0d238cda47daa58f6b8f8953976abe1605d0bc41ccbbba02",
       "ihu": [
         "3.0",
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.1.4",
+          "versionCode": 6,
+          "url": "packages/0x000000D9-0.1.4.zip",
+          "size": 476400,
+          "sha256": "ffbae95ed47b0cd87428a701037c2a152481d00c8d095f4f28054c377770b8b2",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        }
       ]
     },
     {
