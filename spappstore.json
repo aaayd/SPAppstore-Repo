@@ -3,6 +3,20 @@
   "name": "SPAppstore apps",
   "apps": [
     {
+      "id": "0x000000DA",
+      "name": "Android Auto+",
+      "version": "1.0.0",
+      "versionCode": 5,
+      "summary": "Android Auto on the full screen. Needs an Android phone, a USB data cable in the car's Android Auto socket, and auto-launch of the car's own Android Auto turned off.",
+      "author": "aaayd / mrmees",
+      "url": "packages/0x000000DA-1.0.0.zip",
+      "size": 328342,
+      "sha256": "51a57da32a8a98a900ea125bf49ced4ac02d48a8402a0e54709d45eec298e10d",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000D0",
       "name": "Doom",
       "version": "0.1.3",
