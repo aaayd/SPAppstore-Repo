@@ -34,7 +34,7 @@
       "name": "Lichess",
       "version": "0.1.4-beta",
       "versionCode": 5,
-      "summary": "Unofficial client for Lichess. Beta, not yet tried in a car.",
+      "summary": "Unofficial client for Lichess",
       "author": "aaayd",
       "url": "packages/0x000000D9-0.1.4-beta.zip",
       "size": 476409,
