@@ -5,13 +5,13 @@
     {
       "id": "0x000000DA",
       "name": "AAProdigy",
-      "version": "0.1.1-beta",
-      "versionCode": 2,
-      "summary": "Beta, not yet tried in a car. OpenAuto Prodigy for the Sensus: Android Auto on the full screen, by Wi-Fi or cable. Works out of the box; its protocol part has connected to a real phone over Wi-Fi.",
+      "version": "0.1.2-beta",
+      "versionCode": 3,
+      "summary": "Beta. OpenAuto Prodigy for the Sensus: Android Auto on the full screen, by cable or Wi-Fi. Starts in a car; Android Auto itself has not come up there yet, and 0.1.2 is made to fix that. Works with a real phone over Wi-Fi on a PC.",
       "author": "aaayd / mrmees",
-      "url": "packages/0x000000DA-0.1.1-beta.zip",
-      "size": 326314,
-      "sha256": "cfffdd2ef3214686afe4fe53f53df05da461eec98dbf33db9a022135b73fd6ab",
+      "url": "packages/0x000000DA-0.1.2-beta.zip",
+      "size": 327749,
+      "sha256": "4d020fc688d3a5b8564c86cc131a1e11b68f24aa6f0b4dd4809ff3ea8f3b4c1e",
       "ihu": [
         "3.2"
       ]
