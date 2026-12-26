@@ -30,6 +30,21 @@
       ]
     },
     {
+      "id": "0x000000D6",
+      "name": "Fuel",
+      "version": "0.1.0-beta",
+      "versionCode": 1,
+      "summary": "Premium fuel around the car: the cheapest, the nearest, and whether the drive is worth it. Also chargers.",
+      "author": "nis057489",
+      "url": "packages/0x000000D6-0.1.0-beta.zip",
+      "size": 2046094,
+      "sha256": "2ae8f3e6d30bd095daf686f6868fecf277d5562bc2e96c64100a973fd4780591",
+      "ihu": [
+        "3.0",
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000D9",
       "name": "Lichess",
       "version": "1.0.0",
