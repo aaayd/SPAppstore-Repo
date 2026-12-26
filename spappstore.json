@@ -67,6 +67,21 @@
       ]
     },
     {
+      "id": "0x000000D5",
+      "name": "RemoteLogger",
+      "version": "0.1.0-beta",
+      "versionCode": 1,
+      "summary": "Beta. Uploads the logs of all homebrew apps, and those on a USB stick, to your own log server. Not yet tried in a car.",
+      "author": "aaayd",
+      "url": "packages/0x000000D5-0.1.0-beta.zip",
+      "size": 248158,
+      "sha256": "0dc3a77380ed693f2843ac6f041258ef5ac94194068863ea18682394e34e62fb",
+      "ihu": [
+        "3.0",
+        "3.2"
+      ]
+    },
+    {
       "id": "0x00000081",
       "name": "Sensus Capture",
       "version": "SF",
