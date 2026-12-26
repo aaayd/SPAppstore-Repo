@@ -2,7 +2,7 @@
 
 Finds premium fuel around the car on the Volvo Sensus head unit (IHU, Windows Embedded Compact 7 with Qt 5.1), and marks **the cheapest** and **the nearest**. It also finds chargers.
 
-**0.1.1-beta.** 0.1.0 runs in a car with software 3.2; this version has only been tried on a PC. It is built for software 3.0 and 3.2, nobody has tried it on a 3.0.
+**0.1.2-beta.** 0.1.1 runs in a car with software 3.2; this version has only been tried on a PC. It is built for software 3.0 and 3.2, nobody has tried it on a 3.0.
 
 > [!CAUTION]
 > Unofficial software can damage the head unit; you use this at your own risk. Do not use it while driving.
@@ -55,7 +55,7 @@ The app asks before it goes online. The services get the area looked in, rounded
 
 ## Building
 
-The source is in [`sources/Fuel-0.1.1-beta.zip`](../../sources/Fuel-0.1.1-beta.zip).
+The source is in [`sources/Fuel-0.1.2-beta.zip`](../../sources/Fuel-0.1.2-beta.zip).
 
     pip install ziglang
     python build.py all            the service for the PC, and build/pkg for the unit
@@ -66,5 +66,5 @@ Tests: `tests/test_service.py`, `tests/test_screens.py` (PySide6), and with the 
 
 ## Licences
 
-Made from [Weather for Sensus](https://github.com/aaayd/SensusWeather) by aaayd, and under the same licence: PolyForm Noncommercial 1.0.0, [licence](../../licenses/fuel.txt). All of it: [THIRD-PARTY.md](../../sources/Fuel-0.1.1-beta.zip).
+Made from [Weather for Sensus](https://github.com/aaayd/SensusWeather) by aaayd, and under the same licence: PolyForm Noncommercial 1.0.0, [licence](../../licenses/fuel.txt). All of it: [THIRD-PARTY.md](../../sources/Fuel-0.1.2-beta.zip).
 Required Notice: Copyright (c) 2026 aaayd (https://github.com/aaayd)
