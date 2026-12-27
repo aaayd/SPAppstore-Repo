@@ -227,6 +227,21 @@
       ]
     },
     {
+      "id": "0x000000DF",
+      "name": "Smart Home",
+      "version": "0.1.0-beta",
+      "versionCode": 1,
+      "summary": "Beta. Your own Home Assistant in the car: garage, lights, locks, scenes. Can open the garage when you get home. Not yet tried in a car.",
+      "author": "nis057489",
+      "url": "packages/0x000000DF-0.1.0-beta.zip",
+      "size": 396255,
+      "sha256": "12cf2d5a4e0c8137961354fac5a33d597d656a4c02d75556e94d486ddbda05be",
+      "ihu": [
+        "3.0",
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000D3",
       "name": "Weather",
       "version": "0.1.4",
