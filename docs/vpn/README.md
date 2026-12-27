@@ -2,7 +2,7 @@
 
 A WireGuard client for Volvo Sensus head units (IHU 3.0, 3.1 and 3.2). It lets homebrew apps reach your own network, for example a Home Assistant at home, without opening it to the internet.
 
-**0.1.1-beta. The tunnel has not run in a car yet.** An earlier test app showed that the unit lets such packets through and is fast enough. The app itself has run on a PC and in an emulator of the unit's processor, against Linux's own WireGuard.
+**0.1.1. The tunnel has not run in a car yet.** An earlier test app showed that the unit lets such packets through and is fast enough. The app itself has run on a PC and in an emulator of the unit's processor, against Linux's own WireGuard.
 
 | Not connected | The car's key | Your server | Connected |
 |---|---|---|---|
@@ -39,5 +39,5 @@ After the car has started, open the app once. The tunnel then stays up while oth
 
 ## Source and licences
 
-The source is [VPN-0.1.1-beta.zip](../../sources/VPN-0.1.1-beta.zip), with the tests; also on [GitHub](https://github.com/nis057489/sensusvpn). Made from [Weather for Sensus](https://github.com/aaayd/SensusWeather) by aaayd, and under the same licence: [PolyForm Noncommercial 1.0.0](../../licenses/vpn.txt). It contains [BearSSL](https://www.bearssl.org/) (MIT), [lwIP](https://savannah.nongnu.org/projects/lwip/) (BSD) and [OpenIHU](https://github.com/x119/OpenIHU) (MIT).
+The source is [VPN-0.1.1.zip](../../sources/VPN-0.1.1.zip), with the tests; also on [GitHub](https://github.com/nis057489/sensusvpn). Made from [Weather for Sensus](https://github.com/aaayd/SensusWeather) by aaayd, and under the same licence: [PolyForm Noncommercial 1.0.0](../../licenses/vpn.txt). It contains [BearSSL](https://www.bearssl.org/) (MIT), [lwIP](https://savannah.nongnu.org/projects/lwip/) (BSD) and [OpenIHU](https://github.com/x119/OpenIHU) (MIT).
 Required Notice: Copyright (c) 2026 aaayd (https://github.com/aaayd)
