@@ -1,0 +1,55 @@
+# Looks at every pull request, so that no two apps get in each other's way on a unit, and the icons fit its menu. It only reads: nothing of
+# a package is run. Nothing is installed, so there is nothing to cache: most of its time is getting the packages, and only those are got.
+name: Check the apps
+
+on:
+  pull_request:
+  push:
+    branches: [main, beta]
+
+permissions:
+  contents: read
+
+# a newer push to a pull request ends the check of the older one; every push to main and beta is checked to the end
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1      # v7.0.1
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            packages
+            images
+            tools
+      # repo-tool.py: the check that the README asks for, and what reads .vbf packages. A fixed commit; raise it for a newer one.
+      - name: Get repo-tool.py
+        run: curl -fsSL --retry 3 -o "$RUNNER_TEMP/repo-tool.py" https://raw.githubusercontent.com/aaayd/SPAppstore-SampleRepo/8b5c5b11c520177a601a074fcc22d2415ec9460d/repo-tool.py
+      - name: The checker finds what it should
+        run: python3 -m unittest discover -s tools
+      - name: The index and the packages are sound
+        run: python3 "$RUNNER_TEMP/repo-tool.py" check .
+      - name: No two apps conflict, and the icons fit
+        env:
+          PUSHED: ${{ github.event_name == 'push' && github.ref_name || '' }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          also=()
+          for b in main beta; do
+            from="refs/heads/$b"
+            if [ "$b" = "$PUSHED" ]; then from="$BEFORE"; fi      # after a push: what was there before it, not the push itself
+            if [ "$from" = 0000000000000000000000000000000000000000 ]; then continue; fi
+            # without the files: git gets the few packages that differ when the checker asks for them
+            if git fetch --quiet --depth=1 --filter=blob:none origin "$from:refs/remotes/store/$b"; then
+              also+=(--also "store/$b")
+            else
+              echo "::warning::could not get $b: not compared with it"
+            fi
+          done
+          python3 tools/check-conflicts.py "${also[@]}" --repo-tool "$RUNNER_TEMP/repo-tool.py"

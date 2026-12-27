@@ -13,6 +13,8 @@
       "size": 770989,
       "sha256": "ab310d052434dbf161f0cc3a52f9bd17af9e3fbfb25f97e52c1daf1d2aa2d454",
       "ihu": [
+        "3.0",
+        "3.1",
         "3.2"
       ],
       "versions": [
@@ -23,6 +25,8 @@
           "size": 769500,
           "sha256": "25891d3fa12f8d3c23033af59b70baab5e45c4c48a295cc0bebe840720394d0a",
           "ihu": [
+            "3.0",
+            "3.1",
             "3.2"
           ]
         },
@@ -33,6 +37,8 @@
           "size": 809708,
           "sha256": "543a85660c300e65ebbb7c6c1ef08a615e0f8fc1970cf6d31c0710d1752ca9be",
           "ihu": [
+            "3.0",
+            "3.1",
             "3.2"
           ]
         },
@@ -71,17 +77,27 @@
     {
       "id": "0x000000DB",
       "name": "CarPlay Full",
-      "version": "0.1.5",
-      "versionCode": 6,
-      "summary": "One tap to CarPlay in full view, and live in the tile on the home screen. Uninstall Lysview first.",
+      "version": "0.3.1",
+      "versionCode": 10,
+      "summary": "One tap to CarPlay in full view, and live in the tile on the home screen. As an experiment, the iPhone's map on the driver display. Uninstall Lysview first.",
       "author": "nis057489",
-      "url": "packages/0x000000DB-0.1.5.zip",
-      "size": 66517,
-      "sha256": "ebeee58e28a9d25bd8ae3d1042aa2e6e762d8f6bd840ceb08205811474519d84",
+      "url": "packages/0x000000DB-0.3.1.zip",
+      "size": 412433,
+      "sha256": "4025d723fa36a759c2a97e94c08383fb34203db010cc6483913301e40b9ca2ca",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.5",
+          "versionCode": 6,
+          "url": "packages/0x000000DB-0.1.5.zip",
+          "size": 66517,
+          "sha256": "ebeee58e28a9d25bd8ae3d1042aa2e6e762d8f6bd840ceb08205811474519d84",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.3",
           "versionCode": 4,
@@ -126,6 +142,7 @@
       "sha256": "25709a935463b65e32168994bcee7711b13b1e68c353d51e5d9fa63e5e38064b",
       "ihu": [
         "3.0",
+        "3.1",
         "3.2"
       ],
       "versions": [
@@ -137,6 +154,7 @@
           "sha256": "61db7243f4da4ee19889ea68aae4531dee676a9ec3cdcf1bac6bfcb2ee2a6afa",
           "ihu": [
             "3.0",
+            "3.1",
             "3.2"
           ]
         },
@@ -147,6 +165,34 @@
           "size": 2756679,
           "sha256": "62f35db2ea9f632b2e90c5c7c607bf2d323302d778cc5ff7d09c1061fd5c5584",
           "ihu": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0x000000D6",
+      "name": "Fuel",
+      "version": "0.1.4",
+      "versionCode": 6,
+      "summary": "Premium petrol or diesel around the car: the cheapest, the nearest, and whether the drive is worth it. Also chargers.",
+      "author": "nis057489",
+      "url": "packages/0x000000D6-0.1.4.zip",
+      "size": 2047375,
+      "sha256": "00f4d275326a447366010ccb2b7ded160befd066a34429b465ba6b838338ffc4",
+      "ihu": [
+        "3.0",
+        "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.1.2-beta",
+          "versionCode": 3,
+          "url": "packages/0x000000D6-0.1.2-beta.zip",
+          "size": 2050589,
+          "sha256": "5521ee8ad79817212fb445cbf6251d339f9a20f155b16ab8f1dae4b9b7c1b68e",
+          "ihu": [
+            "3.0",
             "3.2"
           ]
         }
@@ -164,6 +210,7 @@
       "sha256": "184d5d4e800179ae0d238cda47daa58f6b8f8953976abe1605d0bc41ccbbba02",
       "ihu": [
         "3.0",
+        "3.1",
         "3.2"
       ],
       "versions": [
@@ -175,6 +222,7 @@
           "sha256": "ffbae95ed47b0cd87428a701037c2a152481d00c8d095f4f28054c377770b8b2",
           "ihu": [
             "3.0",
+            "3.1",
             "3.2"
           ]
         }
@@ -206,6 +254,7 @@
       "sha256": "82ec96d02ea96cc6cdc987705e430ef6a12e004e80cad1d617048e3b5856bbf8",
       "ihu": [
         "3.0",
+        "3.1",
         "3.2"
       ],
       "versions": [
@@ -217,6 +266,7 @@
           "sha256": "ddd33ce1cecbdaeb502863d25c5cfaa8a74ba5bd4e944c29494fca9c81fb34ca",
           "ihu": [
             "3.0",
+            "3.1",
             "3.2"
           ]
         },
@@ -228,6 +278,7 @@
           "sha256": "0dc3a77380ed693f2843ac6f041258ef5ac94194068863ea18682394e34e62fb",
           "ihu": [
             "3.0",
+            "3.1",
             "3.2"
           ]
         }
@@ -248,6 +299,22 @@
       ]
     },
     {
+      "id": "0x000000E0",
+      "name": "VPN",
+      "version": "0.1.1",
+      "versionCode": 4,
+      "summary": "WireGuard for homebrew apps: reaches your own network, such as Home Assistant at home. Not yet tried in a car.",
+      "author": "nis057489",
+      "url": "packages/0x000000E0-0.1.1.zip",
+      "size": 262058,
+      "sha256": "75a358fa86bc96c927e2f5938afd9e319ff8e438e93fd9fa5dda0654503c25d2",
+      "ihu": [
+        "3.0",
+        "3.1",
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000D3",
       "name": "Weather",
       "version": "0.1.4",
@@ -259,6 +326,7 @@
       "sha256": "4cc60f2379c70b46939c72323fc2541be210a68fe0a22d850a8bb72e44ed34de",
       "ihu": [
         "3.0",
+        "3.1",
         "3.2"
       ],
       "versions": [
@@ -270,6 +338,7 @@
           "sha256": "915007d8bc9eac41207dd150ab53629ff0c90cd8113fb3b363ec15b777cdad2a",
           "ihu": [
             "3.0",
+            "3.1",
             "3.2"
           ]
         },
@@ -281,6 +350,7 @@
           "sha256": "63c055f5ae085cd1ec5aedc5990ef6b35752c6d89865d957a21d06780cd87cbd",
           "ihu": [
             "3.0",
+            "3.1",
             "3.2"
           ]
         },
