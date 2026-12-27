@@ -69,6 +69,52 @@
       ]
     },
     {
+      "id": "0x000000DB",
+      "name": "CarPlay Full",
+      "version": "0.1.4",
+      "versionCode": 5,
+      "summary": "One tap to CarPlay in full view, and live in the tile on the home screen. Uninstall Lysview first.",
+      "author": "nis057489",
+      "url": "packages/0x000000DB-0.1.4.zip",
+      "size": 66516,
+      "sha256": "111656fe6421f4b2499134f318b70fc73e0af49c6f7de0a8599786c41d94e5fe",
+      "ihu": [
+        "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.1.3",
+          "versionCode": 4,
+          "url": "packages/0x000000DB-0.1.3.zip",
+          "size": 65365,
+          "sha256": "30ce0121b2fac35cbcfb72a76b71adde5140dfcac489017ddfb06b7bd212a854",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.1.1",
+          "versionCode": 2,
+          "url": "packages/0x000000DB-0.1.1.zip",
+          "size": 65366,
+          "sha256": "fb92dbd77bb9e094f0a74fe9dae8c65e4fd71b59875e79c0f5e4619158bd5703",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.1.0",
+          "versionCode": 1,
+          "url": "packages/0x000000DB-0.1.0.zip",
+          "size": 65327,
+          "sha256": "f74087c4afe7b5a45759a0af423bdb33bd66e034369aee633ebd93516f5ddbff",
+          "ihu": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
       "id": "0x000000D0",
       "name": "Doom",
       "version": "0.1.3",
