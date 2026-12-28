@@ -217,19 +217,31 @@
     {
       "id": "0x000000D5",
       "name": "RemoteLogger",
-      "version": "0.1.2",
-      "versionCode": 3,
+      "version": "0.1.3",
+      "versionCode": 4,
       "summary": "Uploads the logs of all homebrew apps, and those on a USB stick, to your own log server, on the internet or at home.",
       "author": "aaayd",
-      "url": "packages/0x000000D5-0.1.2.zip",
-      "size": 274452,
-      "sha256": "82ec96d02ea96cc6cdc987705e430ef6a12e004e80cad1d617048e3b5856bbf8",
+      "url": "packages/0x000000D5-0.1.3.zip",
+      "size": 276996,
+      "sha256": "75bd2207ec5f4680a1a80d869ea1010419ffb8570d1b0f219ea2352b903d1d24",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.2",
+          "versionCode": 3,
+          "url": "packages/0x000000D5-0.1.2.zip",
+          "size": 274452,
+          "sha256": "82ec96d02ea96cc6cdc987705e430ef6a12e004e80cad1d617048e3b5856bbf8",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.1-beta",
           "versionCode": 2,
