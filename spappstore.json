@@ -337,13 +337,13 @@
     {
       "id": "0x000000D3",
       "name": "Weather",
-      "version": "0.2.0-beta",
-      "versionCode": 6,
+      "version": "0.2.1",
+      "versionCode": 7,
       "summary": "Weather for half and full screen, from Open-Meteo, with a rain radar from RainViewer.",
       "author": "aaayd",
-      "url": "packages/0x000000D3-0.2.0-beta.zip",
-      "size": 3958748,
-      "sha256": "fefcd170dad5ce99063b107f72c16f5bb4ab418969f329c2e1489e21df2facfb",
+      "url": "packages/0x000000D3-0.2.1.zip",
+      "size": 3958732,
+      "sha256": "d663a2dbe88101482bc6854cd11182a2926497745fbb2dfc6113fd3e069e1777",
       "ihu": [
         "3.0",
         "3.1",
