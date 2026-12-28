@@ -251,6 +251,20 @@
       ]
     },
     {
+      "id": "0x000000C8",
+      "name": "Quick Start",
+      "version": "1.3.2",
+      "versionCode": 132,
+      "summary": "Lets one app of your choice, such as Android Auto+, load first when the car starts",
+      "author": "bfvogel",
+      "url": "packages/0x000000C8-1.3.2.vbf",
+      "size": 54504,
+      "sha256": "25b26222b4bcd9020660ac8bfd5434ffac8aff43b3575d286ef655195c3fc185",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000D5",
       "name": "RemoteLogger",
       "version": "0.1.3",
