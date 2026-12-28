@@ -241,6 +241,22 @@
       ]
     },
     {
+      "id": "0x000000D1",
+      "name": "SensNES",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "NES games from a USB stick, full screen, with save states, battery saves and sound. Tested in a car with 3.2; built for 3.0 too, tried there on a computer only.",
+      "author": "pengee",
+      "url": "packages/0x000000D1-0.1.0.zip",
+      "size": 552758,
+      "sha256": "63baeb70dcf1cd625f897fbee97ef7706d9df51177fef3e3247a07d3f4da7301",
+      "ihu": [
+        "3.0",
+        "3.1",
+        "3.2"
+      ]
+    },
+    {
       "id": "0x00000081",
       "name": "Sensus Capture",
       "version": "SF",
