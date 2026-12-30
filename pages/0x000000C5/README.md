@@ -2,7 +2,7 @@
 
 Files, photos, videos, music and calendar from your own [Nextcloud](https://nextcloud.com), on the car's screen. An unofficial client, not affiliated with Nextcloud GmbH or Volvo.
 
-**Not yet tried in a car.** It was tested in an emulator of the IHU 3.0 and 3.2 only.
+**Tried in a car with an IHU 3.2, a Volvo XC40:** all features worked, but it was not tested in depth. On a 3.0 or 3.1 not tried in a car yet; for the 3.0 it was tested in an emulator.
 
 ![Home](images/home.png)
 
