@@ -6,11 +6,52 @@ Copyright (C) 2026 Zephyre195
 Copyright (C) 2026 aaayd (https://github.com/aaayd): the window, log, H.264, video decoder and drawing code come from
 SensusAuto 0.1.0-beta and SensusMirror 0.2.2-beta (https://github.com/aaayd/SPAppstore-Repo, branch beta).
 The iPhone's map on the driver display comes from Lysview 2.0 (https://github.com/Zephyre195/lysviewv2.0) by Zephyre195. It is decoded with FFmpeg's
-H.264 decoder: GNU Lesser General Public License 2.1 or later, see the end of this file; its source is in
-https://github.com/nis057489/Sensus-CarPlay-Core, third_party/ffmpeg.
+H.264 decoder: GNU Lesser General Public License 2.1 or later, see carplay-core.txt.
 
 This program is free software: GNU General Public License version 2, see GPL-2.0.txt. It comes without any warranty.
 Its source code goes with every copy, or is offered where the copy came from.
+
+The small runtime and CE build tools are by X119 and OpenIHU contributors: see openihu.txt (MIT).
+Credit to sls13n for Sensus Qt interface research (MIT).
+OpenIHU also showed that CarPlay can fill a Sensus screen, and what size in millimetres it needs.
+
+No vehicle software, CarPlay implementation or Qt libraries are included.
+
+----------------------------------------------------------------------
+
+From CarPlay Core:
+
+CarPlay Core | Personal, noncommercial project
+Made from Lysview (https://github.com/Lystic317/lysviewv2.0) by way of CarPlay Full (https://github.com/nis057489/Sensus_Fullscreen_Carplay).
+Changed by nis057489 in December 2026: only CarPlay is left, split into a core and an example, with up to 60 pictures a second.
+Experimental. Not affiliated with Volvo or Apple.
+
+Copyright (C) 2026 Zephyre195
+Copyright (C) 2026 aaayd (https://github.com/aaayd): the window, log, H.264, video decoder and drawing code come from
+SensusAuto 0.1.0-beta and SensusMirror 0.2.2-beta (https://github.com/aaayd/SPAppstore-Repo, branch beta).
+
+The addresses for the DiPO.exe with the checksum 0F5D5C05 were found by zengchao0215 (https://github.com/Lystic317/lysviewv2.0/pull/2).
+
+For an IHU 3.0:
+The unit's filters and its video plane (core/graph30.c, core/graph30.h, tests/graph30_test.c, tests/test_graph30.py, tests/host30) are by Salru13 and KxP, for
+Android Auto+ (https://github.com/aaayd/SensusAndroidAutoPlus), changed for CarPlay. The division for its processor (ihu/divide.s) is by aaayd, from
+there too. Android Auto+ is under the GNU General Public License version 3; aaayd, whose project it is, has permitted the use of these files here under
+version 2.
+The addresses for the DiPO.exe with the checksum D9E75D0D, and how the phone is allowed to take the screen there, were found by kaamo5
+(https://github.com/kaamo5/lysviewv2.0).
+The thread that only draws, for 60 pictures a second there (core/graph30.c, core/plane.c, with its tests), is by mazzarin, from Mjolnir 0.1.20
+(https://github.com/mazzarin/sensus-apps), under version 2. So is which picture is drawn next, and the log about it (core/ways.c, core/trace.c), and the way straight into the display (core/direct.c), from Mjolnir 0.1.26.
+That an iPhone may take the screen by itself, and what helps against it (phone_took_it() in core/car30.c), was found by mazzarin too.
+That a second finger can be added where DipoClient.dll sends a touch, and the places of that library on an IHU 3.0 (CODE_30 and LIBRARY in core/into.c), are from
+mazzarin's Stormbreaker 0.1.14 (https://github.com/mazzarin/sensus-apps), under version 2.
+That a stream 748 wide needs a decoder that is told 960 was found by sls13n (OpenIHU, MIT).
+
+This program is free software: GNU General Public License version 2, see GPL-2.0.txt. It comes without any warranty.
+Its source code goes with every copy, or is offered where the copy came from.
+
+The iPhone's map on the driver display comes from Lysview 2.0 (https://github.com/Zephyre195/lysviewv2.0) by Zephyre195, changed here. It is decoded
+with the H.264 decoder of FFmpeg 7.1.6 (https://ffmpeg.org), unmodified, by the FFmpeg developers: GNU Lesser General Public License 2.1 or later, see
+"ffmpeg-COPYING.LGPLv2.1". Its source is in third_party/ffmpeg.
 
 The small runtime and CE build tools are by X119 and OpenIHU contributors: see openihu.txt (MIT).
 Credit to sls13n for Sensus Qt interface research (MIT).
