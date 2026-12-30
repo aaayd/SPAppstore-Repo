@@ -17,9 +17,11 @@ Type your server's address, press **Connect** and scan the QR code with your pho
 
 ## What it does
 
-- Files: browse, search, favourites, rename, delete, share by QR code, save to a USB stick
+- Files: browse, search, favourites, rename, delete, share by QR code, save files or whole folders to a USB stick
 - Music that plays on while you drive, with the driver display and the car's buttons
 - Photos, texts, PDFs and videos while parked. PDFs that need a password cannot be opened
+- Goes on where you stopped in a video, a PDF or a long recording
+- A passenger can go on watching a video on the road, asked for every video. The driver must not watch: in many countries that is against the law
 - Calendar and notifications
 - PIN lock, and up to four people signed in
 
@@ -41,7 +43,9 @@ Version 0.1.2, in a Volvo XC40 with an IHU 3.2. These worked:
 - The reversing camera: it comes up while the app is in use, and afterwards the app is back and goes on working
 - Finding one's way around the app in general
 
-**Known bug:** in the tile, the space at the top is not quite right.
+**Known bug in 0.1.2:** in the tile, the space at the top stays empty. Changed in 0.1.3.
+
+**New in 0.1.3 and not tried in a car yet:** going on where you stopped, saving folders, photos by date, the passenger's video, and the changed tile.
 
 Not reported from a car yet: signing in by QR code, the car's play, next and previous buttons, the driver display, phone calls, the calendar, saving to a USB stick, and long use.
 
