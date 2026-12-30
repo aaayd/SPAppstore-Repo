@@ -245,15 +245,15 @@
       "changes": "pages/0x000000B9/CHANGELOG.md"
     },
     {
-      "id": "0x000000E3",
+      "id": "0x0000005A",
       "name": "Plex",
       "version": "1.0.1",
       "versionCode": 6,
       "summary": "Unofficial Plex client",
       "author": "aaayd",
-      "url": "packages/0x000000E3-1.0.1.zip",
-      "size": 828553,
-      "sha256": "c7c78eeda9daf38efa4588ad02965d552244f48cade495d42fc81c0a6d252e75",
+      "url": "packages/0x0000005A-1.0.1.zip",
+      "size": 828467,
+      "sha256": "fd2b3e76085e4d3237e38e9c18990f5bfa8422f6205581ade37b1d0cae5502ae",
       "ihu": [
         "3.0",
         "3.1",
