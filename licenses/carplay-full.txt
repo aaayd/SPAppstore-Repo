@@ -53,6 +53,9 @@ The iPhone's map on the driver display comes from Lysview 2.0 (https://github.co
 with the H.264 decoder of FFmpeg 7.1.6 (https://ffmpeg.org), unmodified, by the FFmpeg developers: GNU Lesser General Public License 2.1 or later, see
 "ffmpeg-COPYING.LGPLv2.1". Its source is in third_party/ffmpeg.
 
+How that map gets onto the driver display of an IHU 3.0 (core/display30.c, and the places for it in core/into.c), and that the CarPlay program 08B3C81F has the same places as D9E75D0D, is from
+mazzarin's Stormbreaker 0.1.16. What an iPhone on a wireless adapter does there is from mazzarin's Mjolnir 0.1.33. Both: https://github.com/mazzarin/sensus-apps, under version 2.
+
 The small runtime and CE build tools are by X119 and OpenIHU contributors: see openihu.txt (MIT).
 Credit to sls13n for Sensus Qt interface research (MIT).
 OpenIHU also showed that CarPlay can fill a Sensus screen, and what size in millimetres it needs.
