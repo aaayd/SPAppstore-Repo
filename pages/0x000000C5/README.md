@@ -38,11 +38,12 @@ Version 0.1.2, in a Volvo XC40 with an IHU 3.2. These worked:
 - Signing in with an account and password, over HTTPS on a domain
 - Setting a PIN, entering it, and the lock that comes by itself after a time
 - Opening different files: pictures, Markdown texts (`.md`), PDFs with zooming in, and a video with sound
+- The reversing camera: it comes up while the app is in use, and afterwards the app is back and goes on working
 - Finding one's way around the app in general
 
 **Known bug:** in the tile, the space at the top is not quite right.
 
-Not reported from a car yet: signing in by QR code, the car's play, next and previous buttons, the driver display, the reversing camera, phone calls, the calendar, saving to a USB stick, and long use.
+Not reported from a car yet: signing in by QR code, the car's play, next and previous buttons, the driver display, phone calls, the calendar, saving to a USB stick, and long use.
 
 ## Testers wanted
 
