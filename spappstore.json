@@ -447,21 +447,6 @@
       "changes": "pages/0x00000081/CHANGELOG.md"
     },
     {
-      "id": "0x00000082",
-      "name": "SensusProbe",
-      "version": "RF",
-      "versionCode": 1,
-      "summary": "Full eMMC and NOR capture of the 3.2, verified on the stick before the marker; bare stick, no config; progress and ETA",
-      "author": "pengee",
-      "url": "packages/0x00000082-RF.vbf",
-      "size": 220425,
-      "sha256": "929dad8dabe33712c38e2e824ff689efc9fe9756d4e9db8fb355c43ee024338e",
-      "ihu": [
-        "3.2"
-      ],
-      "icon": "images/0x00000082.png"
-    },
-    {
       "id": "0x000000E0",
       "name": "VPN",
       "version": "0.1.1",
