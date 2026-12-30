@@ -329,22 +329,6 @@
       ]
     },
     {
-      "id": "0x000000B9",
-      "name": "Lysview",
-      "version": "0.1.0-beta",
-      "versionCode": 1,
-      "summary": "CarPlay in full view, with news, Wikipedia and a browser. Not yet tried in a car.",
-      "author": "Zephyre195",
-      "url": "packages/0x000000B9-0.1.0-beta.zip",
-      "size": 258731,
-      "sha256": "87fc1a0f8285859b05e30d2f6d35a2ebcf93c240dcfa946939c8f2cf4dfc0f3e",
-      "ihu": [
-        "3.2"
-      ],
-      "page": "pages/0x000000B9/README.md",
-      "changes": "pages/0x000000B9/CHANGELOG.md"
-    },
-    {
       "id": "0x0000005A",
       "name": "Plex",
       "version": "1.0.1",
@@ -415,6 +399,24 @@
           ]
         }
       ]
+    },
+    {
+      "id": "0x000000C5",
+      "name": "Senscloud",
+      "version": "0.1.2",
+      "versionCode": 3,
+      "summary": "Your own Nextcloud in the car: files, photos, music, videos, PDFs and calendar. Unofficial. Tried in a car with a 3.2, not in depth.",
+      "author": "aflorea4",
+      "url": "packages/0x000000C5-0.1.2.vbf",
+      "size": 2820333,
+      "sha256": "f27aaba2a7bacb1903a64b960421248adfdf187f00a488b7d9bf3914e58e13e8",
+      "ihu": [
+        "3.0",
+        "3.1",
+        "3.2"
+      ],
+      "page": "pages/0x000000C5/README.md",
+      "changes": "pages/0x000000C5/CHANGELOG.md"
     },
     {
       "id": "0x00000081",
