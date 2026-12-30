@@ -19,14 +19,15 @@ Type your server's address, press **Connect** and scan the QR code with your pho
 
 - Files: browse, search, favourites, rename, delete, share by QR code, save to a USB stick
 - Music that plays on while you drive, with the driver display and the car's buttons
-- Photos, texts and videos while parked
+- Photos, texts, PDFs and videos while parked. PDFs that need a password cannot be opened
 - Calendar and notifications
 - PIN lock, and up to four people signed in
 
 ![Files](images/files.png)
+![A PDF](images/pdf.png)
 ![Player](images/player.png)
 ![Calendar](images/calendar.png)
 
 The login is stored on the unit, where other apps can read it. Sign out before you give the car away.
 
-Source and details: [github.com/aflorea4/senscloud](https://github.com/aflorea4/senscloud), GPL 3.0.
+Source and details: [github.com/aflorea4/senscloud](https://github.com/aflorea4/senscloud), GPL 3.0. PDFs are drawn by [MuPDF](https://mupdf.com), GNU AGPL 3.0.
