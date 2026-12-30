@@ -333,15 +333,15 @@
       "changes": "pages/0x000000B9/CHANGELOG.md"
     },
     {
-      "id": "0x000000DB",
+      "id": "0x0000005A",
       "name": "Plex",
-      "version": "1.0.0",
-      "versionCode": 5,
+      "version": "1.0.1",
+      "versionCode": 6,
       "summary": "Unofficial Plex client",
       "author": "aaayd",
-      "url": "packages/0x000000DB-1.0.0.zip",
-      "size": 828550,
-      "sha256": "1c6e0d02b64472813b1f3fd267269c7636fc700bf50e0525e0cfec53dca0a348",
+      "url": "packages/0x0000005A-1.0.1.zip",
+      "size": 828467,
+      "sha256": "fd2b3e76085e4d3237e38e9c18990f5bfa8422f6205581ade37b1d0cae5502ae",
       "ihu": [
         "3.0",
         "3.1",
@@ -419,6 +419,21 @@
       ],
       "page": "pages/0x00000081/README.md",
       "changes": "pages/0x00000081/CHANGELOG.md"
+    },
+    {
+      "id": "0x00000082",
+      "name": "SensusProbe",
+      "version": "RF",
+      "versionCode": 1,
+      "summary": "Full eMMC and NOR capture of the 3.2, verified on the stick before the marker; bare stick, no config; progress and ETA",
+      "author": "pengee",
+      "url": "packages/0x00000082-RF.vbf",
+      "size": 220425,
+      "sha256": "929dad8dabe33712c38e2e824ff689efc9fe9756d4e9db8fb355c43ee024338e",
+      "ihu": [
+        "3.2"
+      ],
+      "icon": "images/0x00000082.png"
     },
     {
       "id": "0x000000E0",
