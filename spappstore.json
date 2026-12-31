@@ -321,6 +321,20 @@
       ]
     },
     {
+      "id": "0x00000093",
+      "name": "IHU-Z",
+      "version": "0.48",
+      "versionCode": 143,
+      "summary": "See what is going on inside the unit: crashes, busy programs, memory, disk. Changes no settings. Beta; tried on an IHU 3.2.",
+      "author": "daifuku-labs",
+      "url": "packages/0x00000093-0.48.vbf",
+      "size": 204800,
+      "sha256": "90ed5d26c230d8d0b8e153812737331673e2d96e3cecd3bc5dbc995d36094d62",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000D9",
       "name": "Lichess",
       "version": "1.0.0",
