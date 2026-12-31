@@ -449,6 +449,23 @@
       ]
     },
     {
+      "id": "0x000000E1",
+      "name": "Screen Off",
+      "version": "1.0.0",
+      "versionCode": 5,
+      "summary": "Turns the backlight of the centre screen off, with a fade; a tap or the home button turns it on. Off and on work in a car with a 3.2; the switches in it are new and not tried in a car yet.",
+      "author": "aaayd",
+      "url": "packages/0x000000E1-1.0.0.zip",
+      "size": 78511,
+      "sha256": "df729eb898f6270b4e79492cd4bbe13a2da48f723081ad6935480573e2a97a8e",
+      "ihu": [
+        "3.0",
+        "3.2"
+      ],
+      "page": "pages/0x000000E1/README.md",
+      "changes": "pages/0x000000E1/CHANGELOG.md"
+    },
+    {
       "id": "0x000000C5",
       "name": "Senscloud",
       "version": "0.1.3",
