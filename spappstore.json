@@ -129,11 +129,11 @@
       "name": "CarPlay Full",
       "version": "0.8.2",
       "versionCode": 42,
-      "summary": "Works on 3.0, 3.1 and 3.2. 0.8.2 is not tried in a car yet, 0.8.1 ran well on a 3.2. Uninstall Lysview first. CarPlay in full view, pinch to zoom, the iPhone's map on the driver display.",
+      "summary": "Works on 3.0, 3.1 and 3.2, as owners told us; 0.8.2 is tried on a 3.2 only. Uninstall Lysview first. CarPlay in full view, pinch to zoom, the iPhone's map on the driver display.",
       "author": "nis057489",
       "url": "packages/0x000000DB-0.8.2.zip",
       "size": 481240,
-      "sha256": "c604a387fed140eaacbdb1c6cfb26dc67418e16299bfb836886f915bccebbc5c",
+      "sha256": "593e8d8f68c821708812afcb078f531dd11ed8077e04ac0230ed4719ecf34613",
       "versions": [
         {
           "version": "0.8.1",
