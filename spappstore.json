@@ -323,13 +323,13 @@
     {
       "id": "0x00000093",
       "name": "IHU-Z",
-      "version": "0.49",
-      "versionCode": 144,
+      "version": "0.50",
+      "versionCode": 145,
       "summary": "See what is going on inside the unit: crashes, busy programs, memory, disk. Changes no settings. Beta; tried on an IHU 3.2.",
       "author": "daifuku-labs",
-      "url": "packages/0x00000093-0.49.vbf",
-      "size": 196483,
-      "sha256": "a02921e56ea15a2e5733e741037b06a4a6f964d01da306d9e4fac6c40ac34ab3",
+      "url": "packages/0x00000093-0.50.vbf",
+      "size": 197455,
+      "sha256": "734caececf277043d2b3de3d4c98bf7be215c73ac8f2cf8c4ebac28b14132ea4",
       "ihu": [
         "3.2"
       ]
