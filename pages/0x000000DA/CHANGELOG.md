@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.8.32
+
+Not tried in a car yet. IHU 3.1 and 3.2, with *Car audio: Car's own* or *Stays on*.
+
+**The radio no longer comes on by itself when the car starts**
+
+- A car that is shut off while Android Auto plays starts with this app as its media source. The app took that for the radio having been cut off by its being opened, and gave the sound to the source it remembered, so a radio station from an earlier drive played until the phone was connected. Seen in a car's log at every start, from 3.8.21 on
+- Now the car goes on with the phone's sound: nothing plays until the phone is there, and then the phone does
+- Nothing else changes: a car that is shut off with the radio starts with the radio, and opening the app while the radio plays leaves the radio on
+
 ## 3.8.31
 
 Not tried in a car yet.
