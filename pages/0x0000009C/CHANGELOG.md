@@ -1,0 +1,131 @@
+# Changelog
+
+The versions before 0.7.0 were private and are listed only to show what has been tried.
+
+## 0.8.1 (1 January 2027): test version
+
+Repairs after the first drive with 0.8.0, and clearer texts. **It has run on a computer only, not in a car yet.** Settings from 0.7.2 or 0.8.0 stay when you install it over them.
+
+Changed:
+- **Touch on all pages of the app is new.** A tap counts when the finger comes off up to 40 points beside the button. For 0.3 seconds after a page opens, and for a quarter of a second at the place you have just tapped, a tap is left out, so that one tap does not do two things.
+- The language button no longer lies where the settings icon of the start page is. It has changed places with Trials.
+- In Tiles and Landscape the settings icon begins lower, away from the car's top bar, its area is larger, and you see when you press it. The rows of Landscape are higher while no tyre warning is shown.
+- About a hundred texts are rewritten, in Czech and in English. In Czech the trials are now called Pokusy.
+- When the car's CarPlay program empties the place of the song's name, the old name stays for no longer than 8 seconds, then the line is empty. The log says why no name is shown.
+- The log notes where and when the app's own pages were tapped. Where you tap in CarPlay it does not note.
+- Wider view asks the iPhone for 30 pictures a second if Lighter map on the driver display is on. That is a trial, off after installing. Without it the rate stays at 14 to 15.
+
+Known faults:
+- **Why taps were lost in 0.8.0 is known only in part.** Every shortcut whose tap reached the program in the first drive was carried out. So we cannot promise that touch in Tiles, Calm and Landscape is right before it has been tried in a car.
+- **The song's name between the dials can still be missing**, sometimes until the iPhone is unplugged and connected again. In the first drive it came in two of five connections. The car itself did not show it either. The cause is not known.
+- **Wider view makes the map between the dials less smooth:** 14 to 15 pictures a second. With Near view it is 30. If the video chip fails in the middle of a connection with Wider view, the processor has to decode 30 pictures a second until you unplug the iPhone, and the map may stutter.
+- **Once in the first drive with 0.8.0** the car closed the app when the iPhone was connected again after four minutes, and showed its own CarPlay. The app started again by itself 11 seconds later. We do not know why.
+- **The app's icon can be missing in the car's menu.** The app itself opens all the same. The cause is not known. A trial can put the icon back, it is off after installing.
+- **With a wireless CarPlay adapter keep the window between the dials and Pinch to zoom off.** A tester with an XC90 and IHU 3.2 reported that the whole display unit restarted after starting an earlier version with one. The cause is not known.
+- After the app has been used, the car's own CarPlay can stay black until you close the app and connect the iPhone again. We know this from the code.
+- With the CarPlay program `0F5D5C05` the map between the dials does not work, and CarPlay may be small after the iPhone is connected a second time. Nobody has tried the app in such a car.
+- If the app or the car stops within 20 seconds after the iPhone connects, the app turns the window between the dials and Pinch to zoom off. That does not prevent a crash, only its repetition.
+- In the Classic theme the largest Tall clock touches the roof of the XC90 and XC40.
+- Buttons on the steering wheel do not work. The car does not pass them on.
+
+## 0.8.0 (1 January 2027): test version
+
+The first public version. **Published after tests on a computer only.** Since then tried in one car, a V60 with IHU 3.2 and a cable: 35 minutes on a drive without a crash, and after the camera CarPlay came back both times. What does not work well is under Known faults. Other cars, other CarPlay programs and wireless adapters are not tried with it. There is one edition for everybody now.
+
+New:
+- Four themes: Classic (the look so far, set after installing), Tiles, Calm and Landscape, each with four or five colours. They are on the page Theme and car in the settings.
+- The range on fuel next to the date, off after installing.
+- In the trials, off after installing: the app can put back its icon in the car's menu if the file is missing. At each start the log notes whether it is there.
+- A hidden part for developers. It only reads.
+
+Changed:
+- Large CarPlay is drawn as soon as a picture is whole. Only the changed parts of the map between the dials are written. Both helped in an emulator. In the V60 CarPlay has the same delay as with 0.7.2, 18 to 19 ms, so do not expect it to be faster.
+- Only the page that is seen is loaded at the start, the other one a little later.
+- The advice in the app's texts: a display with Sensus cannot be restarted by hand, so lock the car and leave it for about half an hour.
+- If the app, the car's CarPlay program or the display unit stops within 20 seconds after the iPhone connects, the app turns the window between the dials and Pinch to zoom off, and the page says why. This does not prevent a crash, only its repetition, and it has only run on a computer. If the car cuts the power in that time, the window can be off without a crash.
+- While the window between the dials is off, the dial icon opens its page with a warning instead of turning it on.
+- The trial of a lower map is over. It left an empty strip under the map and hid the arrival time.
+
+Fixed:
+- The dial icon brings the map back with the song, if you chose it so.
+- CarPlay took a slower way for a whole run when the car gave the app a piece of graphics memory in an unusual place.
+- One reason why the name of the song before stayed between the dials, as one tester saw. In a car the old name can still stay, see the known faults.
+- If the video chip (a trial) cannot decode the map, the processor takes over.
+- Two possible crashes in the core, found in CarPlay Full 0.8.9. No test brings them about, so only the normal way is checked.
+
+Known faults (some are repaired in 0.8.1):
+- **Touch in the new themes:** in Tiles, Calm and Landscape the start page responds badly, sometimes only to the third tap, probably worst in Landscape. Classic, set after installing, works well. Please stay with it for now.
+- **The language can change by itself, in every theme:** one tap on the settings icon can also switch the app's language. The language button at the top right of the settings brings it back.
+- **The car's own menu can open instead of the settings** in Tiles and Landscape, because the settings icon is right under the car's top bar.
+- **The song's name between the dials is sometimes missing, and sometimes the old one stays**, until the iPhone is unplugged and connected again. The cause is not known. When the name was missing, the car itself did not show it either.
+- **Wider view makes the map between the dials less smooth:** 14 to 15 pictures a second. With Near view it is 30.
+- **The app's icon can be missing in the car's menu.** The app itself opens all the same.
+- About the missing icon: 0.7.2 lost it after the display's next start, and with 0.8.0 its files were missing in the V60 too. We do not know the cause.
+- **With a wireless CarPlay adapter keep the window between the dials and Pinch to zoom off.** A tester with an XC90 and IHU 3.2 reported that the whole display unit restarted after starting an earlier version with one. The cause is not known.
+- After the app has been used, the car's own CarPlay can stay black until you close the app and connect the iPhone again. We know this from the code.
+- With the CarPlay program `0F5D5C05` the map between the dials does not work, and CarPlay may be small after the iPhone is connected a second time. Nobody has tried the app in such a car.
+- In the Classic theme the largest Tall clock touches the roof of the XC90 and XC40.
+- Buttons on the steering wheel do not work. The car does not pass them on.
+
+## 0.7.2 (1 January 2027): test version
+
+Worked in one car, a V60 with IHU 3.2, only while parked. There is no separate 0.7.1, its changes are here.
+
+New:
+- The app is now called **SensPlay** (before: CarPlay TEST), with a new icon and a new sign for CarPlay on the start page.
+- Clock style: tap the clock to choose one of six typefaces, five weights, three sizes and eight colours, for the start page and the driver display together or each on its own. After installing the clock looks as before.
+- Car look: a line drawing of the XC40.
+- In the trials, off after installing: a lower map from the iPhone when a song is shown under it.
+
+Changed:
+- With a song under it, the map keeps its full width and is cut a little at the top and bottom. In 0.7.0 it was made smaller, which gave it sharp edges and a black gap at its sides.
+- Once the window between the dials is on, the dial icon changes between the map and the clock. Turning it off is on the page Driver display.
+- Date and clock in the tile are higher, away from the car.
+
+Fixed:
+- If a saved own picture cannot be shown, the page says so after a restart too.
+- Long dates fit in the tile, and two texts that were cut short or too close to an edge are right.
+
+Known faults:
+- Two taps on the dial icon change Map and now playing to Map. Choose it again on the page Driver display.
+- Updating from 0.7.0 loses the settings, because the app has a new name.
+- The icon in the car's menu was the old one at first and missing after the display's next start.
+- Buttons on the steering wheel do not work. The car does not pass them on.
+
+## 0.7.0 (31 December 2026): test version
+
+The first version for testers. Tried in one car, a V60 with IHU 3.2, only while parked.
+
+New:
+- Five icons at the bottom of the start page: CarPlay, navigation, music, phone and the window between the dials.
+- A choice of the navigation app: Waze, Google Maps or Apple Maps.
+- A page for the window between the dials: what is shown with and without a route, colours, background and the area of the map.
+- Car look: line drawings of the V60, S60, V90, S90, XC60 and XC90, four backgrounds, or your own picture from a USB stick.
+- Czech and English.
+- Clock on the tile.
+- In the trials, off after installing: back to the whole screen after the camera, large CarPlay with the app closed, the video chip decoding the map, and the map over a wireless adapter.
+
+Fixed:
+- The current song has a strip of its own under the map and no longer covers it.
+- After an iPhone connects, the start page stays instead of CarPlay.
+- The map between the dials should no longer flicker or disappear while driving. **Not tried on a drive yet.**
+- The car's own notes about restarts go into the saved log only if you turn that on.
+
+Known faults:
+- With a song under it, the map has sharp edges and a black gap at its sides.
+- Buttons on the steering wheel do not work. The car does not pass them on.
+- If your own picture is damaged, the original drawing is shown, but after a restart the page still says that yours is.
+
+## 0.6.0 (31 December 2026): private
+
+Tried in one car.
+- The current song between the dials was shown, but covered part of the arrival line in Waze.
+- The map with a wider area was readable when parked. During a drive it flickered and disappeared.
+- Buttons on the steering wheel did not work.
+
+## 0.5.0 (31 December 2026): private
+
+Tried in one car.
+- The start page, large CarPlay with Waze, the shortcuts and the clock between the dials worked.
+- The screen came back to the app after the reversing camera. After reversing twice in quick succession the app stayed a tile.
+- CarPlay once came up small after the iPhone was connected. Connecting it again helped.

@@ -315,6 +315,23 @@
       "changes": "pages/0x000000D5/CHANGELOG.md"
     },
     {
+      "id": "0x0000009C",
+      "name": "SensPlay",
+      "version": "0.8.1",
+      "versionCode": 12,
+      "summary": "Test version, 0.8.1 not tried in a car yet, 0.8.0 in one V60 (3.2). Large CarPlay, themes; map, clock or song on the 12.3\" driver display. Use a cable. Uninstall CarPlay Full first.",
+      "author": "AdisDevCZ",
+      "url": "packages/0x0000009C-0.8.1.vbf",
+      "size": 7216660,
+      "sha256": "9c850506690fb4e32e6047a2aa87d7bc4ec2762c03b962efdceb961854b1038c",
+      "ihu": [
+        "3.2"
+      ],
+      "icon": "images/0x0000009C.png",
+      "page": "pages/0x0000009C/README.md",
+      "changes": "pages/0x0000009C/CHANGELOG.md"
+    },
+    {
       "id": "0x00000081",
       "name": "Sensus Capture",
       "version": "SF",
