@@ -1,5 +1,20 @@
 # Changelog
 
+## 3.8.33
+
+This package has not been tried in a car.
+
+**CarLife, for phones without Android Auto** (by don2ccc, pull request 65)
+
+- *How to connect* on the first page now has a choice, *Android Auto* or *CarLife*. *CarLife* connects to a phone's CarLife instead of Android Auto: Xiaomi CarWith, OPPO Car+, vivo Jovi InCar or Baidu CarLife+. It is off unless you choose it, and Android Auto is unchanged
+- Over Wi-Fi only: put the car and the phone in the same network (the phone's hotspot is the usual way), then start the wireless connection to the car in CarWith or CarLife+ on the phone
+- Picture, touch, the car's keys, music and directions; the song's title and artist on the driver display. No map or turns there, no voice button, and the phone is not told that the car is driving
+- Its author ran it with a Xiaomi phone (CarWith) in a Volvo V60 of 2020. Other phones and cars, and an IHU 3.0, have not been tried
+
+**Less work without a phone** (by samazak, pull request 79)
+
+- With no phone connected the app looks for the steering wheel's voice button 20 times a second instead of 1000. With a phone, and on an IHU 3.0, nothing changes
+
 ## 3.8.32
 
 Not tried in a car yet. IHU 3.1 and 3.2, with *Car audio: Car's own* or *Stays on*.

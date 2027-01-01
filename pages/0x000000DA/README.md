@@ -8,7 +8,7 @@ Android Auto on the **full screen** of your Sensus, by cable or Wi-Fi, with touc
 ![Settings for the driver display](images/driver-display.png)
 
 > [!WARNING]
-> **This is the beta.** 3.8.32 has not been tried in a car in this form. Try it parked first. **Versions** takes you back to an older one.
+> **This is the beta.** 3.8.33 has not been tried in a car in this form. Try it parked first. **Versions** takes you back to an older one.
 
 ## What it does
 
