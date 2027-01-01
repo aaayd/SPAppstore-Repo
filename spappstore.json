@@ -127,14 +127,26 @@
     {
       "id": "0x000000DB",
       "name": "CarPlay Full",
-      "version": "0.8.9",
-      "versionCode": 49,
-      "summary": "Works on 3.0, 3.1 and 3.2, as owners told us; 0.8.5 is tried on a 3.2, 0.8.9 not yet. Uninstall Lysview first. CarPlay in full view, pinch to zoom, and the iPhone's map on the driver display.",
+      "version": "0.8.10",
+      "versionCode": 50,
+      "summary": "Works on 3.0, 3.1 and 3.2, as owners told us; 0.8.9 is tried on a 3.2, 0.8.10 not yet. Uninstall Lysview first. CarPlay in full view, pinch to zoom, and the iPhone's map on the driver display.",
       "author": "nis057489",
-      "url": "packages/0x000000DB-0.8.9.zip",
-      "size": 489796,
-      "sha256": "488addb039a9a3a0da3a0ee222c0f75907fd036da4c51cd714c169f672c009ab",
+      "url": "packages/0x000000DB-0.8.10.zip",
+      "size": 502490,
+      "sha256": "104649f9c4a7f48732eb8ac3b4a9975a495105fbfe912a599351c452c6e3ef7b",
+      "ihu": [
+        "3.0",
+        "3.1",
+        "3.2"
+      ],
       "versions": [
+        {
+          "version": "0.8.9",
+          "versionCode": 49,
+          "url": "packages/0x000000DB-0.8.9.zip",
+          "size": 489796,
+          "sha256": "488addb039a9a3a0da3a0ee222c0f75907fd036da4c51cd714c169f672c009ab"
+        },
         {
           "version": "0.8.8",
           "versionCode": 48,
@@ -255,16 +267,6 @@
           "url": "packages/0x000000DB-0.1.5.zip",
           "size": 66517,
           "sha256": "ebeee58e28a9d25bd8ae3d1042aa2e6e762d8f6bd840ceb08205811474519d84",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.1.3",
-          "versionCode": 4,
-          "url": "packages/0x000000DB-0.1.3.zip",
-          "size": 65365,
-          "sha256": "30ce0121b2fac35cbcfb72a76b71adde5140dfcac489017ddfb06b7bd212a854",
           "ihu": [
             "3.2"
           ]
