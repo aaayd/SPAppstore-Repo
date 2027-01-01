@@ -1,5 +1,12 @@
 # Changes
 
+## 0.1.4
+
+- Smoother videos, above all in Full HD: the app hands the screen a quarter of the data, and keeps more pictures ready
+- Sound has twice the reserve for moments in which the car is busy
+- Videos load a little more before they begin, so that they stop less often on the way
+- Videos with 50 or 60 pictures a second go on at once after a wait for the internet. It took up to eight seconds
+
 ## 0.1.3
 
 - **Goes on where you stopped**, in videos, PDFs and recordings of ten minutes or more. **Continue** on the home page brings back what played last, also after the car was off

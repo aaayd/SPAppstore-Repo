@@ -467,13 +467,13 @@
     {
       "id": "0x000000C5",
       "name": "Senscloud",
-      "version": "0.1.3",
-      "versionCode": 4,
+      "version": "0.1.4",
+      "versionCode": 5,
       "summary": "Your own Nextcloud in the car: music, photos, videos, PDFs, files and calendar. Goes on where you stopped, and saves folders to USB. Unofficial, and tried in one car so far.",
       "author": "aflorea4",
-      "url": "packages/0x000000C5-0.1.3.vbf",
-      "size": 2833638,
-      "sha256": "b1b9ab5aebbf0e70c3bf0e6b4aa9bb72d08c1b363c882b56ca0dda0d8c670cdb",
+      "url": "packages/0x000000C5-0.1.4.vbf",
+      "size": 2835129,
+      "sha256": "a8f5f81c58a9eb23223b1bcf502f7f731fe7f7f0d0414e85eb977ce433714933",
       "ihu": [
         "3.0",
         "3.1",
@@ -482,6 +482,18 @@
       "page": "pages/0x000000C5/README.md",
       "changes": "pages/0x000000C5/CHANGELOG.md",
       "versions": [
+        {
+          "version": "0.1.3",
+          "versionCode": 4,
+          "url": "packages/0x000000C5-0.1.3.vbf",
+          "size": 2833638,
+          "sha256": "b1b9ab5aebbf0e70c3bf0e6b4aa9bb72d08c1b363c882b56ca0dda0d8c670cdb",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.2",
           "versionCode": 3,

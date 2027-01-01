@@ -9,6 +9,12 @@ An unofficial, free and open source client, not affiliated with Nextcloud GmbH o
 ![The music player](images/player.png)
 ![Photos by date](images/photos.png)
 
+## New in 0.1.4
+
+- **Smoother videos**, above all in Full HD, and more reserve for the sound
+- Videos load a little more before they begin, so that they stop less often on the way
+- Videos with 50 or 60 pictures a second go on at once after a wait for the internet
+
 ## New in 0.1.3
 
 - **Go on where you stopped**, in videos, PDFs and recordings of ten minutes or more. **Continue** on the home page brings back what played last, also after the car was off
@@ -70,7 +76,7 @@ Music, lists and the calendar stay. Keyboard, photos, texts and PDFs are closed 
 
 Version 0.1.2, in one Volvo XC40 with an IHU 3.2, not in depth. These worked: installing, the tile and full screen, sound and volume, signing in with a name and password, the PIN lock, pictures, texts, PDFs, a video with sound, and the reversing camera while the app is in use.
 
-**Not tried in a car yet:** what is new in 0.1.3, and the app as a whole on a 3.0 or 3.1. Nobody has reported on signing in by QR code, the car's play, next and previous buttons, the driver display, phone calls, the calendar or the USB stick either.
+**Not tried in a car yet:** what is new in 0.1.3 and 0.1.4, and the app as a whole on a 3.0 or 3.1. Nobody has reported on signing in by QR code, the car's play, next and previous buttons, the driver display, phone calls, the calendar or the USB stick either.
 
 > [!CAUTION]
 > Installing unofficial software can permanently damage your car's head unit. You use it at your own risk.
