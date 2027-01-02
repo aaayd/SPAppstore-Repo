@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.8.34
+
+Not tried in a car yet.
+
+**Map off is the car's own driver display again** (*Settings, Driver display*)
+
+- Switching *Map* off gives the driver display back to the car, at once: it shows what it would without this app, which is the song with its cover while this app has the sound
+- Before, with *Music* on, the song stayed there alone, drawn by the app over the map's place. That is still to be had: switch *Music* on while *Map* is off
+
 ## 3.8.33
 
 This package has not been tried in a car.
