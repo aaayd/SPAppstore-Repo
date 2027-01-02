@@ -271,6 +271,20 @@
       "changes": "pages/0x000000D9/CHANGELOG.md"
     },
     {
+      "id": "0x000000C2",
+      "name": "Quake II",
+      "version": "0.1.1-beta",
+      "versionCode": 2,
+      "summary": "Beta, not yet tried in a car. Quake II with touch controls or an Xbox pad, while parked. No game data is included: bring baseq2/pak0.pak on a USB stick.",
+      "author": "AYastrebov",
+      "url": "packages/0x000000C2-0.1.1-beta.zip",
+      "size": 677515,
+      "sha256": "bc665a0587b54f788d0c3cd54eb392811ddd13671246f46926f1d8ba5c960e4c",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000D5",
       "name": "RemoteLogger",
       "version": "0.1.2",
