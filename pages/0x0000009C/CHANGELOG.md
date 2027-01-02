@@ -2,9 +2,30 @@
 
 The versions before 0.7.0 were private and are listed only to show what has been tried.
 
+## 0.8.3 (2 January 2027): test version
+
+Small repairs after 0.8.2 ran in a car. **It has run on a computer only, not in a car yet.** Settings from 0.7.2 or newer should stay when you install it over them.
+
+Changed:
+- **Touch in Tiles, Calm and Landscape.** With 0.8.2 the display in one V60 cancelled about half of the presses in these themes within 5 milliseconds, 75 of 148, and none of 56 in Classic. I do not know why. Two things are different now. The areas for the finger are built the way Classic has them, and a press that the display cancels within 60 milliseconds counts as a tap. **This is a safety net, not a repair of a known cause.** If something gets pressed by itself, turn off **Count a touch the car takes back at once** on the third page of the trials. It is on after installing.
+- **Open CarPlay when an iPhone connects** now also counts for an iPhone that is connected already when you open the app. Before, you got the start page.
+- When you leave CarPlay for the start page yourself, it stays until the iPhone is unplugged or you open CarPlay again. The reversing camera does not bring CarPlay back over it.
+- The fuel range next to the date has a small fuel pump in front of it instead of a word.
+- If the app does not find the song's place in the car's CarPlay program, it offers to save a copy of that program. The stick does not work while the iPhone is connected, so the copy is now kept in the display first, and the button **To the stick** moves it over once the iPhone is unplugged. It is a file of Volvo's, so do not publish it.
+- The log says why the car icon in CarPlay is at the top and not in the dock.
+
+Known faults:
+- **IHU 3.0 is not checked with this version.** It uses a system function that older versions did not. If a 3.0 lacks it, the app will not open. The app is listed for 3.2 only. If you have a 3.0 and 0.8.2 runs there, keep the file of 0.8.2. I have not verified going back to an older version.
+- **The car's own CarPlay can stay black** after you have used the app, until you close the app and connect the iPhone again.
+- **The app's icon can be missing in the car's menu.** In the V60 it was there right after installing 0.8.2 and gone after the display's next start. The app itself opens all the same.
+- The map between the dials can stutter on a drive, with Near view too.
+- The song's name goes about 8 seconds after you pause the music.
+- What the app does with a wireless adapter and when the car starts is still checked only in an emulator. **The restart of the whole display unit with an adapter** is not explained. Keep the window between the dials and Pinch to zoom off with one.
+- The others of 0.8.1 and 0.8.2 below.
+
 ## 0.8.2 (2 January 2027): test version
 
-Wireless adapters, the start with the car, and repairs in the part that runs inside the car's CarPlay program. **It has run on a computer only, not in a car yet. What it does with a wireless adapter and when the car starts is checked only in an emulator.** The pages are the same as in 0.8.1. Settings from 0.7.2 or newer should stay when you install it over them.
+Wireless adapters, the start with the car, and repairs in the part that runs inside the car's CarPlay program. **Published after tests on a computer only.** Since then it has run in one V60 with a cable for about 35 minutes, partly on a drive, without a crash. What it does with a wireless adapter and when the car starts is checked only in an emulator. The pages are the same as in 0.8.1. Settings from 0.7.2 or newer should stay when you install it over them.
 
 Changed:
 - **Wireless adapters on IHU 3.2.** An adapter takes the screen without being asked, so the car opened its own CarPlay page and closed the app. Now the app remembers an adapter once one has taken the screen in two connections while SensPlay was open and waiting for CarPlay. **Those first two times the app still closes.** From the third connection on CarPlay should stay in SensPlay. After three connections in a row by cable the app forgets the adapter again. With some adapters this may not help at all.
@@ -21,6 +42,7 @@ Fixed, for every car, with a cable too:
 
 Known faults:
 - All of those of 0.8.1 below, apart from the start with the car.
+- **Touch in Tiles, Calm and Landscape is still unreliable.** In the V60 the display cancelled about half of the presses. 0.8.3 is made to deal with it.
 - **The restart of the whole display unit with a wireless adapter**, which a tester reported with an earlier version, **is not explained, and I do not claim that it is repaired.** Keep the window between the dials and Pinch to zoom off with an adapter.
 
 ## 0.8.1 (1 January 2027): test version
