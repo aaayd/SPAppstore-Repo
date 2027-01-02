@@ -1,8 +1,18 @@
 # Changelog
 
+## 0.8.12
+
+Has run in a car, and Chinese shows properly there.
+
+- **In Korean too**, by norux. Not seen in a car yet: if you get boxes in place of letters, please tell us. If Homebrew has no Korean to choose, set it to **Automatic** and the car to Korean
+
+## 0.8.11
+
+- The map on the driver display should stay after the reversing camera, a call or a message of the car's. By neexbeast, in whose XC60 with an IHU 3.2 an earlier form of it worked. Not confirmed in this form yet
+
 ## 0.8.10
 
-Not in a car yet. Only the app's own page has changed.
+Only the app's own page has changed.
 
 - **In German, Polish, and Simplified and Traditional Chinese too.** It follows the language chosen in Homebrew. The translations are drafts: corrections are welcome
 
