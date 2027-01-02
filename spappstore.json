@@ -477,6 +477,24 @@
       "changes": "pages/0x000000E1/CHANGELOG.md"
     },
     {
+      "id": "0x000000B7",
+      "name": "Senscale",
+      "version": "0.1.3",
+      "versionCode": 4,
+      "summary": "Your car in your own Tailscale or Headscale network, for homebrew apps that use it as their proxy. Exit nodes, MagicDNS. Unofficial, and only briefly tried in one car.",
+      "author": "aflorea4",
+      "url": "packages/0x000000B7-0.1.3.vbf",
+      "size": 839632,
+      "sha256": "47478828bc2f193b7084bf1815859072ad108ecd30614e18b6417fc71a983e0e",
+      "ihu": [
+        "3.0",
+        "3.1",
+        "3.2"
+      ],
+      "page": "pages/0x000000B7/README.md",
+      "changes": "pages/0x000000B7/CHANGELOG.md"
+    },
+    {
       "id": "0x000000C5",
       "name": "Senscloud",
       "version": "0.1.3",
