@@ -7,15 +7,14 @@ Android Auto on the **full screen** of your Sensus, by cable or Wi-Fi, with touc
 ![Settings for the center screen](images/settings.png)
 ![Settings for the driver display](images/driver-display.png)
 
-> [!WARNING]
-> **This is the beta.** 3.8.34 has not been tried in a car in this form. Try it parked first. **Versions** takes you back to an older one.
-
 ## What it does
 
 - **Full screen**, or in the half screen with the next turn and the song
 - **A live map on the driver display**, with the next turn on it and a zoom of its own
 - **Your song and its cover** below that map
 - **The voice button** on the steering wheel: hold it for about a second
+- **Telephone calls** through the car, once the phone is paired with the car's Bluetooth
+- **The radio and the phone side by side**: a switch for whose sound plays, on an IHU 3.1 or 3.2
 - **Head-up display**: the next turn on the windscreen, in a car that has one. Tried in one car with an IHU 3.2, and off until you switch it on
 
 > [!IMPORTANT]
@@ -36,6 +35,10 @@ Nothing happens? Try the car's other USB socket. The app names it too, if the un
 1. In the phone's Android Auto settings, tap *Version* ten times. This is needed only once
 2. Let the car join the phone's hotspot
 3. Choose *Start head unit server* in the menu there, and open Android Auto+
+
+### Without Android Auto
+
+On a phone that has CarLife instead (Xiaomi CarWith, OPPO Car+, vivo Jovi InCar, Baidu CarLife+), choose *CarLife* under *How to connect*. It works over Wi-Fi only, and ran with one Xiaomi phone so far.
 
 ## The driver display
 
