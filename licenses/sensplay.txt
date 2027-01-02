@@ -348,8 +348,8 @@ The app and the core are under the GNU General Public License version 2, whose t
 the car. Here they are: GPL-2.0.txt = LICENSE, openihu.txt = carplay-core/ihu/openihu/LICENSE, carplay-core.txt = carplay-core/NOTICE.txt. FFmpeg's is
 carplay-core/third_party/ffmpeg/COPYING.LGPLv2.1.
 carplay-core/ is a changed copy of CarPlay Core, commit 3af7ee7. Changed from December 2026 to January 2027: build.py, tests/speed.json, tests/test_unit.py and, in core/, carplay.c, carplay_core.h, convert.c, display.c,
-graph30.c, inside.c, inside.h, internal.h, into.c, log.c, map.c, pinch.c, screen.c, video.c. New: tests/data/far.h264, tests/data/map_shown.txt (made-up test
-pictures).
+graph30.c, inside.c, inside.h, internal.h, into.c, log.c, map.c, pinch.c, screen.c, video.c. New: core/adapter.c and core/adapter.h (from a later CarPlay Core, see carplay-core/NOTICE.txt), tests/data/far.h264,
+tests/data/map_shown.txt (made-up test pictures).
 Left out: the build tools in carplay-core/ihu by aaayd, under PolyForm Noncommercial 1.0.0. tools/get-build-tools.py gets them unchanged from CarPlay Core.
 Not under the GPL: qml/img/modely and qml/img/m/auta (see below), third_party/ffmpeg (LGPL 2.1 or later), ihu/openihu (MIT) and the typefaces: Figtree and those in
 qml/hodiny and obrazky/pisma-hodin (OFL 1.1, the licences lie beside them).

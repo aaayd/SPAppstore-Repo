@@ -5,7 +5,7 @@ Apple CarPlay in a large view on the centre screen, with a start page of its own
 ![Start page](images/home-en.png)
 
 > [!WARNING]
-> This is a test version. 0.8.1 has not run in a car yet. 0.8.0 was tried in one car, a V60 with IHU 3.2 and a cable: 35 minutes on a drive without a crash. Other cars, other CarPlay programs and wireless adapters are not tried with either. Try the reversing camera in a parked car first. There is no warranty and you use it at your own risk.
+> This is a test version. 0.8.2 has not run in a car yet. What it does with a wireless adapter and when the car starts is checked only in an emulator. The last version tried on a drive is 0.8.0, in one car, a V60 with IHU 3.2 and a cable: 35 minutes without a crash. I have no full results from other cars, other CarPlay programs or wireless adapters. Try the reversing camera in a parked car first. There is no warranty and you use it at your own risk.
 
 ## SensPlay or CarPlay Full?
 
@@ -18,7 +18,7 @@ SensPlay is made from [CarPlay Full](https://github.com/nis057489/Sensus_Fullscr
 
 - You need an IHU 3.2 in which the car's own CarPlay already works.
 - Uninstall CarPlay Full, Lysview or any other app for large CarPlay first. Two of them get in each other's way.
-- Use a cable. With a wireless adapter keep the window between the dials and Pinch to zoom off: a tester with an XC90 reported that the whole display unit restarted with an earlier version.
+- Use a cable. With a wireless adapter keep the window between the dials and Pinch to zoom off: a tester with an XC90 reported that the whole display unit restarted with an earlier version. The cause is not known. The first two times with an adapter the car's own CarPlay will probably open and close SensPlay.
 - With the CarPlay program `0F5D5C05` nothing is shown between the dials. With the 8" driver display probably nothing either.
 
 ## First start
@@ -29,11 +29,12 @@ The window between the dials is off after installing. The last icon in the row o
 
 ## Known faults
 
-- Touch is new in 0.8.1 on all pages of the app, but not tried in a car yet. In 0.8.0 the start page of Tiles, Calm and Landscape responded badly. If a theme gives you trouble, choose Classic.
+- Touch is new since 0.8.1 on all pages of the app, but I have no results from a car yet. In 0.8.0 the start page of Tiles, Calm and Landscape responded badly. If a theme gives you trouble, choose Classic.
 - The song's name between the dials can be missing until the iPhone is connected again.
 - Wider view makes the map between the dials less smooth, 14 to 15 pictures a second instead of 30.
 - The app's icon can be missing in the car's menu.
 - The car's own CarPlay can stay black after you have used the app, until you close the app and connect the iPhone again.
+- Open the app when the car starts, a trial, does not work in 0.8.1 and older if the display brings the app back by itself as a hidden tile. 0.8.2 is made to repair it, checked only in an emulator.
 
 More is under what is new. The guide and a place for reports are in the repository on GitHub.
 

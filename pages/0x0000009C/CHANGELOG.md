@@ -2,9 +2,30 @@
 
 The versions before 0.7.0 were private and are listed only to show what has been tried.
 
+## 0.8.2 (2 January 2027): test version
+
+Wireless adapters, the start with the car, and repairs in the part that runs inside the car's CarPlay program. **It has run on a computer only, not in a car yet. What it does with a wireless adapter and when the car starts is checked only in an emulator.** The pages are the same as in 0.8.1. Settings from 0.7.2 or newer should stay when you install it over them.
+
+Changed:
+- **Wireless adapters on IHU 3.2.** An adapter takes the screen without being asked, so the car opened its own CarPlay page and closed the app. Now the app remembers an adapter once one has taken the screen in two connections while SensPlay was open and waiting for CarPlay. **Those first two times the app still closes.** From the third connection on CarPlay should stay in SensPlay. After three connections in a row by cable the app forgets the adapter again. With some adapters this may not help at all.
+- More room for the pictures that an adapter sends all at once.
+
+Fixed, for every car, with a cable too:
+- **Open the app when the car starts** (a trial, off after installing). If the display had already brought the app back by itself as a tile that you cannot see, the switch did nothing. Now the app counts as open only once it can be seen. I do not know yet whether the display then really shows it.
+- A command for the iPhone goes only to the connection that is still there. Before, it could go to one that had ended.
+- Each connection of the map between the dials is closed once, not twice.
+- If the app ended in the middle of a call to the car's CarPlay program, that program could wait forever, and CarPlay did not come back until the display's next start. The app now ends such a call when it starts again.
+- After the iPhone was connected again with the app closed, the next start took another 1.5 MB of memory in the car's CarPlay program. Now it uses the same place again.
+- If the reversing camera came on in the very moment when the app gave the screen back, the car's CarPlay program did not learn of it.
+- The log has a correct line about the switch for the start with the car, and Save also copies the small log of the program that opens the app.
+
+Known faults:
+- All of those of 0.8.1 below, apart from the start with the car.
+- **The restart of the whole display unit with a wireless adapter**, which a tester reported with an earlier version, **is not explained, and I do not claim that it is repaired.** Keep the window between the dials and Pinch to zoom off with an adapter.
+
 ## 0.8.1 (1 January 2027): test version
 
-Repairs after the first drive with 0.8.0, and clearer texts. **It has run on a computer only, not in a car yet.** Settings from 0.7.2 or 0.8.0 stay when you install it over them.
+Repairs after the first drive with 0.8.0, and clearer texts. **Published after tests on a computer only.** Settings from 0.7.2 or 0.8.0 stay when you install it over them.
 
 Changed:
 - **Touch on all pages of the app is new.** A tap counts when the finger comes off up to 40 points beside the button. For 0.3 seconds after a page opens, and for a quarter of a second at the place you have just tapped, a tap is left out, so that one tap does not do two things.
@@ -16,13 +37,15 @@ Changed:
 - Wider view asks the iPhone for 30 pictures a second if Lighter map on the driver display is on. That is a trial, off after installing. Without it the rate stays at 14 to 15.
 
 Known faults:
-- **Why taps were lost in 0.8.0 is known only in part.** Every shortcut whose tap reached the program in the first drive was carried out. So we cannot promise that touch in Tiles, Calm and Landscape is right before it has been tried in a car.
+- **Open the app when the car starts (a trial, off after installing) does not work** in a car whose display brings the app back by itself after a start, as a tile that you cannot see. I learned this from one car after 0.8.1 was published. It is the same in all older versions. 0.8.2 is made to repair it.
+- In that car the car's own CarPlay also opened when the iPhone was connected, and closed the app.
+- **Why taps were lost in 0.8.0 is known only in part.** Every shortcut whose tap reached the program in the first drive was carried out. So I cannot promise that touch in Tiles, Calm and Landscape is right before it has been tried in a car.
 - **The song's name between the dials can still be missing**, sometimes until the iPhone is unplugged and connected again. In the first drive it came in two of five connections. The car itself did not show it either. The cause is not known.
 - **Wider view makes the map between the dials less smooth:** 14 to 15 pictures a second. With Near view it is 30. If the video chip fails in the middle of a connection with Wider view, the processor has to decode 30 pictures a second until you unplug the iPhone, and the map may stutter.
-- **Once in the first drive with 0.8.0** the car closed the app when the iPhone was connected again after four minutes, and showed its own CarPlay. The app started again by itself 11 seconds later. We do not know why.
+- **Once in the first drive with 0.8.0** the car closed the app when the iPhone was connected again after four minutes, and showed its own CarPlay. The app started again by itself 11 seconds later. I do not know why.
 - **The app's icon can be missing in the car's menu.** The app itself opens all the same. The cause is not known. A trial can put the icon back, it is off after installing.
 - **With a wireless CarPlay adapter keep the window between the dials and Pinch to zoom off.** A tester with an XC90 and IHU 3.2 reported that the whole display unit restarted after starting an earlier version with one. The cause is not known.
-- After the app has been used, the car's own CarPlay can stay black until you close the app and connect the iPhone again. We know this from the code.
+- After the app has been used, the car's own CarPlay can stay black until you close the app and connect the iPhone again. I know this from the code.
 - With the CarPlay program `0F5D5C05` the map between the dials does not work, and CarPlay may be small after the iPhone is connected a second time. Nobody has tried the app in such a car.
 - If the app or the car stops within 20 seconds after the iPhone connects, the app turns the window between the dials and Pinch to zoom off. That does not prevent a crash, only its repetition.
 - In the Classic theme the largest Tall clock touches the roof of the XC90 and XC40.
@@ -60,9 +83,9 @@ Known faults (some are repaired in 0.8.1):
 - **The song's name between the dials is sometimes missing, and sometimes the old one stays**, until the iPhone is unplugged and connected again. The cause is not known. When the name was missing, the car itself did not show it either.
 - **Wider view makes the map between the dials less smooth:** 14 to 15 pictures a second. With Near view it is 30.
 - **The app's icon can be missing in the car's menu.** The app itself opens all the same.
-- About the missing icon: 0.7.2 lost it after the display's next start, and with 0.8.0 its files were missing in the V60 too. We do not know the cause.
+- About the missing icon: 0.7.2 lost it after the display's next start, and with 0.8.0 its files were missing in the V60 too. I do not know the cause.
 - **With a wireless CarPlay adapter keep the window between the dials and Pinch to zoom off.** A tester with an XC90 and IHU 3.2 reported that the whole display unit restarted after starting an earlier version with one. The cause is not known.
-- After the app has been used, the car's own CarPlay can stay black until you close the app and connect the iPhone again. We know this from the code.
+- After the app has been used, the car's own CarPlay can stay black until you close the app and connect the iPhone again. I know this from the code.
 - With the CarPlay program `0F5D5C05` the map between the dials does not work, and CarPlay may be small after the iPhone is connected a second time. Nobody has tried the app in such a car.
 - In the Classic theme the largest Tall clock touches the roof of the XC90 and XC40.
 - Buttons on the steering wheel do not work. The car does not pass them on.

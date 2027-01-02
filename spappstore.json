@@ -317,13 +317,13 @@
     {
       "id": "0x0000009C",
       "name": "SensPlay",
-      "version": "0.8.1",
-      "versionCode": 12,
-      "summary": "Test version, 0.8.1 not tried in a car yet, 0.8.0 in one V60 (3.2). Large CarPlay, themes; map, clock or song on the 12.3\" driver display. Use a cable. Uninstall CarPlay Full first.",
+      "version": "0.8.2",
+      "versionCode": 13,
+      "summary": "Test version, 0.8.2 not tried in a car yet, 0.8.0 in one V60 (3.2). Large CarPlay, themes; map, clock or song on the 12.3\" driver display. Use a cable. Uninstall CarPlay Full first.",
       "author": "AdisDevCZ",
-      "url": "packages/0x0000009C-0.8.1.vbf",
-      "size": 7216660,
-      "sha256": "9c850506690fb4e32e6047a2aa87d7bc4ec2762c03b962efdceb961854b1038c",
+      "url": "packages/0x0000009C-0.8.2.vbf",
+      "size": 7224979,
+      "sha256": "bcceead81eb0012ac42f21b71ad1ebf3ad76b9116e377254e538a02d96597c1f",
       "ihu": [
         "3.2"
       ],
