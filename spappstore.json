@@ -477,6 +477,24 @@
       "changes": "pages/0x000000E1/CHANGELOG.md"
     },
     {
+      "id": "0x000000A5",
+      "name": "Senradarr",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Your Radarr library in your car: browse, add, search, queue and upcoming. Also through Senscale. Unofficial. Tried in a car with a 3.2: opening, setting up and the screens, not in depth.",
+      "author": "aflorea4",
+      "url": "packages/0x000000A5-0.1.0.vbf",
+      "size": 784951,
+      "sha256": "19cf297782f5dc2a968ac92973af692d0cdcfb822642b1a319a8a89b874afa17",
+      "ihu": [
+        "3.0",
+        "3.1",
+        "3.2"
+      ],
+      "page": "pages/0x000000A5/README.md",
+      "changes": "pages/0x000000A5/CHANGELOG.md"
+    },
+    {
       "id": "0x000000C5",
       "name": "Senscloud",
       "version": "0.1.3",
@@ -507,6 +525,24 @@
           ]
         }
       ]
+    },
+    {
+      "id": "0x000000A6",
+      "name": "Sensonarr",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Your Sonarr library in your car: browse, add, search, queue and upcoming. Also through Senscale. Unofficial. Tried in a car with a 3.2: opening, setting up and the screens, not in depth.",
+      "author": "aflorea4",
+      "url": "packages/0x000000A6-0.1.0.vbf",
+      "size": 785033,
+      "sha256": "4af437e9e6bcf2a23769bae551e3597f70d221f3ba923f1c8fd0e6ffe8cc5382",
+      "ihu": [
+        "3.0",
+        "3.1",
+        "3.2"
+      ],
+      "page": "pages/0x000000A6/README.md",
+      "changes": "pages/0x000000A6/CHANGELOG.md"
     },
     {
       "id": "0x00000081",
