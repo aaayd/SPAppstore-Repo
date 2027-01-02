@@ -18,7 +18,7 @@ An unofficial, free and open source client, not affiliated with Sonarr, Tailscal
 ![Locked with a PIN](images/pin.png)
 
 > [!WARNING]
-> **This app has not run in any car yet**, only in an emulator of the unit's processors, against a made-up Sonarr server. Installing unofficial software can permanently damage your car's head unit. You use it at your own risk.
+> **Tried in a car with an IHU 3.2, not in depth:** it opens, the server, API key and Senscale can be set up, and the screens look right and move smoothly. Not confirmed in a car yet: a connection to a real Sonarr, directly or through Senscale, the PIN, the lock while driving, and IHU 3.0 and 3.1. Those were tested only in an emulator, against a made-up server. Installing unofficial software can permanently damage your car's head unit. You use it at your own risk.
 
 ## New in 0.1.0
 

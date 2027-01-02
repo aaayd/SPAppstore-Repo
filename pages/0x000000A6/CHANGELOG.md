@@ -6,4 +6,4 @@
 - Directly or through Senscale, with the server's certificate checked
 - Lock with a PIN
 - Tile and full screen in eight languages
-- Not tried in a car yet
+- Tried in a car with an IHU 3.2, not in depth: it opens, the server, API key and Senscale can be set up, and the screens look right and move smoothly
