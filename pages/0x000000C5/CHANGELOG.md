@@ -1,5 +1,9 @@
 # Changes
 
+## 0.1.5
+
+- A safety fix: a number that did not fit into its line of text made the app hang. No way to get there in normal use is known
+
 ## 0.1.4
 
 - Smoother videos, above all in Full HD: the app hands the screen a quarter of the data, and keeps more pictures ready
