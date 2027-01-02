@@ -49,12 +49,6 @@ Everything since 3.6.0. It is beta 3.8.34 under a new number. That beta connecte
 - Some adapters refused the connection with status -3 (by timofey97)
 - What a phone sends can no longer write past the end of a name, or claim too much memory (found by kamilpiwko)
 
-**Before you update**
-
-- From a wireless test of the DevRepo (3.8.1, or 3.8.5 to 3.8.18): remove it and restart the unit first
-- Pair the phone with the car's Bluetooth once, for calls
-- Something worse than before? *Versions* takes you back to an older one, and the log helps to find out why
-
 ## 3.8.34
 
 Not tried in a car yet.
