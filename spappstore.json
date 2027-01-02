@@ -5,13 +5,13 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.6.0",
-      "versionCode": 73,
+      "version": "4.0.0",
+      "versionCode": 115,
       "summary": "Android Auto on the full screen, with a fast live map on the driver display (set its application to Map). First turn off auto-launch of the car's own Android Auto.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-3.6.0.zip",
-      "size": 1865246,
-      "sha256": "d5e8d6571ba5ee2b46dd29c1eaf4c97c3f3b6b975040fb624fc190314b409500",
+      "url": "packages/0x000000DA-4.0.0.zip",
+      "size": 1999958,
+      "sha256": "85c347987565284023f81f1b3079361ae5cd8587efa075c6709287dea2c102dc",
       "ihu": [
         "3.0",
         "3.1",
@@ -20,6 +20,18 @@
       "page": "pages/0x000000DA/README.md",
       "changes": "pages/0x000000DA/CHANGELOG.md",
       "versions": [
+        {
+          "version": "3.6.0",
+          "versionCode": 73,
+          "url": "packages/0x000000DA-3.6.0.zip",
+          "size": 1865246,
+          "sha256": "d5e8d6571ba5ee2b46dd29c1eaf4c97c3f3b6b975040fb624fc190314b409500",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "3.5.0",
           "versionCode": 72,
