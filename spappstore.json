@@ -378,13 +378,13 @@
     {
       "id": "0x000000E5",
       "name": "OnlyCarPlay",
-      "version": "1.8.4",
-      "versionCode": 42,
+      "version": "1.8.5",
+      "versionCode": 43,
       "summary": "CarPlay on the full screen, pinch to zoom, and the iPhone's map on the 12-inch driver display. By cable and with several wireless adapters. Use only one full-screen CarPlay app.",
       "author": "ZsomborRajki",
-      "url": "packages/0x000000E5-1.8.4.vbf",
-      "size": 410261,
-      "sha256": "ef3929697c79535e4913da0ce370d4e3eba6ca7d1c4099f3df266539c1a31ba9",
+      "url": "packages/0x000000E5-1.8.5.vbf",
+      "size": 410225,
+      "sha256": "f40cbf84bba35d01b90c52b6133e38335785475e59b50e2dea7df9aff2862fd6",
       "ihu": [
         "3.2"
       ]
