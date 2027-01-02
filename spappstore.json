@@ -543,13 +543,13 @@
     {
       "id": "0x000000D3",
       "name": "Weather",
-      "version": "0.1.4",
-      "versionCode": 5,
-      "summary": "Weather for half and full screen, from Open-Meteo.",
+      "version": "0.2.1",
+      "versionCode": 7,
+      "summary": "Weather for half and full screen, from Open-Meteo, with a rain radar from RainViewer.",
       "author": "aaayd",
-      "url": "packages/0x000000D3-0.1.4.zip",
-      "size": 2387898,
-      "sha256": "4cc60f2379c70b46939c72323fc2541be210a68fe0a22d850a8bb72e44ed34de",
+      "url": "packages/0x000000D3-0.2.1.zip",
+      "size": 3958732,
+      "sha256": "d663a2dbe88101482bc6854cd11182a2926497745fbb2dfc6113fd3e069e1777",
       "ihu": [
         "3.0",
         "3.1",
@@ -558,6 +558,18 @@
       "page": "pages/0x000000D3/README.md",
       "changes": "pages/0x000000D3/CHANGELOG.md",
       "versions": [
+        {
+          "version": "0.1.4",
+          "versionCode": 5,
+          "url": "packages/0x000000D3-0.1.4.zip",
+          "size": 2387898,
+          "sha256": "4cc60f2379c70b46939c72323fc2541be210a68fe0a22d850a8bb72e44ed34de",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.3-beta",
           "versionCode": 4,
