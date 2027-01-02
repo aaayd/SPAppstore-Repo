@@ -2,8 +2,6 @@
 
 ## 4.0.0
 
-Everything since 3.6.0. It is beta 3.8.34 under a new number. That beta connected to a phone in a car with an IHU 3.2, in a short try; the betas before it were driven more. Not every part has been tried in a car.
-
 **What the update changes by itself** (IHU 3.1 and 3.2)
 
 - **The radio plays on** when you open the app or plug the phone in, until the phone plays. *Settings, Advanced, Car audio: Stops* is how it was
