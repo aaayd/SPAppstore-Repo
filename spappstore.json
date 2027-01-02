@@ -3,6 +3,20 @@
   "name": "SPAppstore apps",
   "apps": [
     {
+      "id": "0x000000C2",
+      "name": "Alem FM",
+      "version": "0.3",
+      "versionCode": 3,
+      "summary": "Live radio streams from Alem FM (5 channels, Turkish & English UI). Tested on IHU 3.2.",
+      "author": "Taylan Özgür Ekmen",
+      "url": "packages/0x000000C2-0.3.vbf",
+      "size": 4027416,
+      "sha256": "ed648a1034c53283f401ea7da32b343af2338a796e27a75ad4814c43dce0ac84",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000DA",
       "name": "Android Auto+",
       "version": "4.0.0",
