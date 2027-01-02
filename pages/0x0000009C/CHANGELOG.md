@@ -2,9 +2,30 @@
 
 The versions before 0.7.0 were private and are listed only to show what has been tried.
 
+## 0.8.4 (2 January 2027): test version
+
+Four languages, and repairs after the log of the drive with 0.8.2. **It has run on a computer only, not in a car yet.** Settings from 0.7.2 or newer should stay when you install it over them.
+
+New:
+- **German, Italian, Polish and Slovak.** The button at the top of the settings now opens a page with all six languages. Automatic follows the language of the car's system, and is English if that is none of the six. No native speaker has read the new texts yet, so please tell me about mistakes.
+- A trial, off after installing: **Smoother map while driving**, on the first page of the trials. It works only together with Lighter map on the driver display. CarPlay in the middle could stutter because of it. Nobody has tried it in a car.
+
+Changed:
+- **The song's name stays while the music is paused**, for up to two minutes. Before, it went after about 8 seconds, for example while you dictated a message.
+- **The map between the dials:** only the small parts of a picture that have changed are written. In an emulator that is 36 to 51 % less on a drive, and the picture is the same.
+- **Touch in Tiles and Calm:** there is now a full area in the colour of the page under the settings icon of both, the icons of Calm and the Back button in the settings of Tiles. In the log the display never cancelled a press on a button that has such an area. You do not see it. Landscape stays as it was, and so does the safety net of 0.8.3.
+- **Put back a missing icon in the car's menu** (a trial, off after installing) also works about a minute after the car starts, not only when you open the app. I do not know whether the menu then shows the icon.
+- **Open the app when the car starts** kept turning itself off if a USB stick with the folder `CarPlayV60-off` stayed in the car. That folder is the emergency switch. The page now says so.
+- The app no longer needs the system function that could keep 0.8.3 from opening on an IHU 3.0. That is checked in an emulator only, and the app is still for IHU 3.2.
+
+Known faults:
+- **After the car starts the app may not open on the centre screen**, though the map and the song come up between the dials. I know this from one car with 0.8.3. **0.8.4 does not repair it.** Tap the tile.
+- After a stick with `CarPlayV60-off` the switch for the missing icon looks on, but the icon is put back only when you open the app, until you turn the switch off and on again.
+- The others of 0.8.3 below, apart from the song's name and the one about IHU 3.0.
+
 ## 0.8.3 (2 January 2027): test version
 
-Small repairs after 0.8.2 ran in a car. **It has run on a computer only, not in a car yet.** Settings from 0.7.2 or newer should stay when you install it over them.
+Small repairs after 0.8.2 ran in a car. **Published after tests on a computer only.** Since then I have one short message about it, from a V90 with IHU 3.2: it runs smoothly, but after the car starts the app does not open on the centre screen. Settings from 0.7.2 or newer should stay when you install it over them.
 
 Changed:
 - **Touch in Tiles, Calm and Landscape.** With 0.8.2 the display in one V60 cancelled about half of the presses in these themes within 5 milliseconds, 75 of 148, and none of 56 in Classic. I do not know why. Two things are different now. The areas for the finger are built the way Classic has them, and a press that the display cancels within 60 milliseconds counts as a tap. **This is a safety net, not a repair of a known cause.** If something gets pressed by itself, turn off **Count a touch the car takes back at once** on the third page of the trials. It is on after installing.
