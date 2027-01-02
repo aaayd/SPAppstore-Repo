@@ -10,13 +10,12 @@ An unofficial, free and open source client, not affiliated with Tailscale Inc. o
 ![The tile on the home screen](images/tile.png)
 
 > [!WARNING]
-> **This app has not run in any car yet**, only in an emulator of the unit's processors, against a real Headscale server. With Tailscale's own servers only the way to the sign-in page and its relays were tried. Installing unofficial software can permanently damage your car's head unit. You use it at your own risk.
+> **Tried only briefly, in one XC40 (2019, IHU 3.2).** It opens, signing in with the QR code works, and the devices are listed. Not tried yet in a car: whether other apps get through the tunnel, staying connected when closed, connecting again after a loss of signal, and removing it. Installing unofficial software can permanently damage your car's head unit. You use it at your own risk.
 
-## New in 0.1.2
+## New in 0.1.3
 
-- The screen can no longer stand still for some seconds right after switching on
-- It says so if it is signed in but no relay can be reached
-- It connects again sooner after a while without internet
+- **It stays connected when you close it.** Other apps still get through, until you switch it off or the car turns off
+- Opened again, it shows the connection at once
 
 ## What goes through the tunnel
 
@@ -48,7 +47,7 @@ An unofficial, free and open source client, not affiliated with Tailscale Inc. o
 3. Scan the code with your phone, sign in there and confirm the car. Done.
 4. In the other app, set the proxy `127.0.0.1:47160`, if it has such a setting.
 
-Open Senscale once after the car has started.
+Open Senscale once after the car has started. Then you can close it: it stays connected until you switch it off.
 
 ## While you drive
 
@@ -62,6 +61,7 @@ The connection stays. Only the switch and the state can be seen; lists, settings
 - The car's keys are stored on the unit, where other apps can read them. **Sign out before you give the car away**
 - Nobody can connect to the car through the tunnel
 - It installs no driver and changes nothing in the car's system
+- Before you remove it, switch it off and close it
 - No telemetry, and nothing goes online before you press the button
 
 ## Help make it better

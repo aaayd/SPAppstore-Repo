@@ -1,5 +1,13 @@
 # Changes
 
+## 0.1.3
+
+- Once connected, the tunnel goes on when Senscale is closed, and other apps still get through, until you switch it off or the car turns off. Before, closing the app ended it
+- Opened again, it shows the connection at once instead of connecting anew
+- Closed while switched off, nothing of it is left running. Closed without ever having connected, it gives up after two minutes
+- **Before you remove Senscale, switch it off**
+- Tried briefly in one car (XC40, IHU 3.2): it opens, signs in with the QR code and lists the devices. What is new in this version is not tried in a car yet
+
 ## 0.1.2
 
 - Right after switching on, the screen could stand still for up to four seconds, and the unit's permission to go online could fail because of it
