@@ -513,6 +513,22 @@
       "changes": "pages/0x00000081/CHANGELOG.md"
     },
     {
+      "id": "0x0000009C",
+      "name": "Sensus Probe",
+      "version": "0.3.27",
+      "versionCode": 34,
+      "summary": "Remote shell for the Volvo Sensus IHU over Wi-Fi: streams what the unit tells an app, and takes research commands from a computer — modules, exports, memory, events, UDS",
+      "author": "chrbratt",
+      "url": "packages/0x0000009C-0.3.27.zip",
+      "size": 102928,
+      "sha256": "e297999c83de2b3d89ab4b20b34d0c59a6c0190ea8c8b9b3c1f079c23e0f5c7f",
+      "ihu": [
+        "3.2"
+      ],
+      "page": "pages/0x0000009C/README.md",
+      "changes": "pages/0x0000009C/CHANGELOG.md"
+    },
+    {
       "id": "0x000000E0",
       "name": "VPN",
       "version": "0.1.1",
