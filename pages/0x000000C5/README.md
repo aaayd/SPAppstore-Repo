@@ -1,60 +1,98 @@
 # Senscloud
 
-Files, photos, videos, music and calendar from your own [Nextcloud](https://nextcloud.com), on the car's screen. An unofficial client, not affiliated with Nextcloud GmbH or Volvo.
+**Your own Nextcloud, on the car's screen.** Play your music on the way, leaf through your photos and PDFs while you wait, watch a video when you are parked, and take whole folders along on a USB stick for where there is no internet. Everything comes straight from your own server.
 
-**Tried in one car, a Volvo XC40 with an IHU 3.2**, not in depth. On a 3.0 or 3.1 not tried in a car yet; for the 3.0 it was tested in an emulator. **Testers are wanted**, see below.
+An unofficial, free and open source client, not affiliated with Nextcloud GmbH or Volvo.
 
-![Home](images/home.png)
+![Home, with Continue for what played last](images/continue.png)
+![Your files](images/files.png)
+![The music player](images/player.png)
+![Photos by date](images/photos.png)
 
-## What you need
+## New in 0.1.5
 
-- A Nextcloud 20 or later that the car can reach over the internet, best with HTTPS on port 443
-- An IHU 3.2 for videos. The rest is made for 3.0, 3.1 and 3.2
+- A safety fix: a number that did not fit into its line of text made the app hang. No way to get there in normal use is known
 
-## Signing in
+## New in 0.1.4
 
-Type your server's address, press **Connect** and scan the QR code with your phone. That also works with two-factor sign-in. A name and an app password work too.
+- **Smoother videos**, above all in Full HD, and more reserve for the sound
+- Videos load a little more before they begin, so that they stop less often on the way
+- Videos with 50 or 60 pictures a second go on at once after a wait for the internet
+
+## New in 0.1.3
+
+- **Go on where you stopped**, in videos, PDFs and recordings of ten minutes or more. **Continue** on the home page brings back what played last, also after the car was off
+- **Save a whole folder to the USB stick**, with the folders in it. Stopped on the way, it goes on from there the next time
+- **Photos by date**: newest or oldest first, or only one month or year
+- **Videos for a passenger** on the road, asked for every single video
+- The tile shows the app's icon and name at its top
+
+![Choose a month or a year](images/dates.png)
+![A folder on its way to the USB stick](images/saving.png)
+![Asked for every video on the road](images/passenger.png)
 
 ## What it does
 
-- Files: browse, search, favourites, rename, delete, share by QR code, save files or whole folders to a USB stick
-- Music that plays on while you drive, with the driver display and the car's buttons
-- Photos, texts, PDFs and videos while parked. PDFs that need a password cannot be opened
-- Goes on where you stopped in a video, a PDF or a long recording
-- A passenger can go on watching a video on the road, asked for every video. The driver must not watch: in many countries that is against the law
-- Calendar and notifications
-- PIN lock, and up to four people signed in
+- **Files**: browse, sort, search, add to favorites, rename, delete, and share by QR code
+- **Music**: mp3, flac, wav and m4a with cover, shuffle and repeat. It plays on while you drive
+- **Photos** on the full screen, with a slideshow
+- **PDFs and texts**: swipe from page to page, zoom in
+- **Videos** while parked: mp4, m4v and mov. Others, such as mkv and HEVC, if your Nextcloud has the Memories app with transcoding turned on
+- **USB stick**: what you saved there opens and plays without internet
+- **Calendar** and **notifications** of your Nextcloud
+- **PIN lock**, if you want one, and up to four people signed in
+- English, Romanian, German, French, Spanish, Italian, Dutch and Swedish
 
-![Files](images/files.png)
 ![A PDF](images/pdf.png)
-![Player](images/player.png)
-![Calendar](images/calendar.png)
+![A video, parked](images/video.png)
+![The coming events](images/calendar.png)
+![The tile on the home screen](images/tile.png)
+
+## What you need
+
+- An IHU 3.0, 3.1 or 3.2. **Videos need a 3.2**
+- Homebrew 0.1.16 or later
+- A Nextcloud 20 or later that the car can reach over the internet, best with HTTPS on port 443
+
+## How to install
+
+1. Press **Install** on this page. Your login and settings stay when you update.
+2. Open Senscloud while parked, and go to full screen.
+3. Type your server's address and press **Connect**.
+4. Scan the QR code with your phone and allow the access there. Done.
+
+**Without a phone:** sign in with your name and password instead.
+
+**With two-factor sign-in (2FA):** the QR code works as it is. With a name, type an app password in place of the password. You make one in Nextcloud under **Settings, Security**.
+
+**From a USB stick:** put the `.vbf` from github.com/aflorea4/senscloud/releases on the stick, then in Homebrew open **Repositories**, **Install from USB**.
+
+**To use the USB stick in the app:** open the details of a file or folder, and press **Save to USB stick**. You find it again under **On the USB stick**.
+
+## While you drive
+
+Music, lists and the calendar stay. Keyboard, photos, texts and PDFs are closed until the car stands still, and a video stops.
+
+> [!WARNING]
+> **The driver must not watch.** A passenger can go on with a video, and is asked every time. In many countries a video in the driver's view is against the law, whoever it is for. The app cannot tell who presses the button.
 
 ## Tried in a car
 
-Version 0.1.2, in a Volvo XC40 with an IHU 3.2. These worked:
+Version 0.1.2, in one Volvo XC40 with an IHU 3.2, not in depth. These worked: installing, the tile and full screen, sound and volume, signing in with a name and password, the PIN lock, pictures, texts, PDFs, a video with sound, and the reversing camera while the app is in use.
 
-- Installing with Homebrew
-- Opening and closing, the tile on the home screen, and the full screen
-- Taking over the car's sound, and the volume
-- Signing in with an account and password, over HTTPS on a domain
-- Setting a PIN, entering it, and the lock that comes by itself after a time
-- Opening different files: pictures, Markdown texts (`.md`), PDFs with zooming in, and a video with sound
-- The reversing camera: it comes up while the app is in use, and afterwards the app is back and goes on working
-- Finding one's way around the app in general
+**Not tried in a car yet:** what is new since 0.1.3, and the app as a whole on a 3.0 or 3.1. Nobody has reported on signing in by QR code, the car's play, next and previous buttons, the driver display, phone calls, the calendar or the USB stick either.
 
-**Known bug in 0.1.2:** in the tile, the space at the top stays empty. Changed in 0.1.3.
-
-**New in 0.1.3 and not tried in a car yet:** going on where you stopped, saving folders, photos by date, the passenger's video, and the changed tile.
-
-Not reported from a car yet: signing in by QR code, the car's play, next and previous buttons, the driver display, phone calls, the calendar, saving to a USB stick, and long use.
-
-## Testers wanted
-
-Please try it in your car and say how it went, above all with an IHU 3.0 or 3.1. At [github.com/aflorea4/senscloud/issues](https://github.com/aflorea4/senscloud/issues/new/choose) there are forms for bugs, for ideas and nice to haves, and for what worked in your car.
+> [!CAUTION]
+> Installing unofficial software can permanently damage your car's head unit. You use it at your own risk.
 
 ## Good to know
 
-The login is stored on the unit, where other apps can read it. Sign out before you give the car away.
+- It does not upload or edit files. PDFs that ask for a password, and files of 4 GB or more, cannot be opened
+- Photos go by the date of the file, not by when they were taken
+- The login is stored on the unit, where other apps can read it. Sign out before you give the car away
 
-Source and details: [github.com/aflorea4/senscloud](https://github.com/aflorea4/senscloud), GPL 3.0. PDFs are drawn by [MuPDF](https://mupdf.com), GNU AGPL 3.0.
+## Help make it better
+
+**Testers are wanted**, above all with an IHU 3.0 or 3.1. Say how it went, report a bug or wish for something at github.com/aflorea4/senscloud/issues
+
+Source: github.com/aflorea4/senscloud, GPL 3.0. PDFs are drawn by MuPDF, GNU AGPL 3.0.
