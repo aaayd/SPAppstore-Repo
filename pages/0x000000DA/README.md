@@ -14,7 +14,7 @@ Android Auto on the **full screen** of your Sensus, by cable or Wi-Fi, with touc
 - **Your song and its cover** below that map
 - **The voice button** on the steering wheel: hold it for about a second
 - **Telephone calls** through the car, once the phone is paired with the car's Bluetooth
-- **The radio and the phone side by side**: a switch for whose sound plays, on an IHU 3.1 or 3.2
+- **The radio and the phone side by side**: a switch for whose sound plays. On an IHU 3.0, first choose *Stays on* or *Car's own* under *Settings*, *Advanced*, *Car audio*
 - **Head-up display**: the next turn on the windscreen, in a car that has one. Tried in one car with an IHU 3.2, and off until you switch it on
 
 > [!IMPORTANT]

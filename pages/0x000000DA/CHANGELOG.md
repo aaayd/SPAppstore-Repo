@@ -1,5 +1,18 @@
 # Changelog
 
+## 4.0.1
+
+**IHU 3.0** (by Salru13, driven in a car with a 3.0 for about 3.5 hours)
+
+- **The radio plays on**: *Settings, Advanced, Car audio* is there on a 3.0 too, with the switch between the radio and the phone. It comes as *Stops*, so choose *Stays on* or *Car's own*. Tried with FM in one car, for 38 minutes, not with DAB, AM or USB. It needs the sound program of that car's software (5.1.17): with another one there is no switch
+- **The live map** is a little smoother while little of it changes. A busy map is as before
+- **Music without the map** takes less work: the map that nobody sees is no longer decoded
+
+**All units**
+
+- Less work for the processor with everything the phone sends
+- Music by cable has a little more in hand, so a late packet is not heard
+
 ## 4.0.0
 
 **What the update changes by itself** (IHU 3.1 and 3.2)
