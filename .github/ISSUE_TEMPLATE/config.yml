@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Homebrew itself, or installing it
+    url: https://github.com/aaayd/SPAppstore/issues
+    about: Homebrew does not install, open or update, or you have an idea for it
+  - name: Android Auto+
+    url: https://github.com/aaayd/SensusAndroidAutoPlus/issues
+    about: Faults, questions and ideas
+  - name: CarPlay Full
+    url: https://github.com/nis057489/Sensus_Fullscreen_Carplay/issues
+    about: Faults, questions and ideas, and cars that it does not know yet
+  - name: Adding your own app
+    url: https://github.com/aaayd/SPAppstore-Repo#add-your-app
+    about: Make a pull request. This says how

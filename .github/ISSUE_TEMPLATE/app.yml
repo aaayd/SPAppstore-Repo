@@ -1,0 +1,40 @@
+name: An app from this store
+description: An app does not install or does not work, or its entry here is wrong
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Does the app have a **Source** link on GitHub in [the list](https://github.com/aaayd/SPAppstore-Repo#spappstore-apps)? Then please report it there: that is where its author looks.
+        This form is for apps without a place of their own, and for faults in the store: a wrong version, a download that fails, a text that is not true.
+  - type: input
+    id: app
+    attributes:
+      label: App and its version
+      placeholder: Weather 0.1.4
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+      description: Step by step, and how often. Say so if an earlier version worked.
+    validations:
+      required: true
+  - type: dropdown
+    id: ihu
+    attributes:
+      label: IHU version
+      description: In Homebrew, tap the "i" at the top right.
+      options: ["3.0", "3.1", "3.2", "I don't know"]
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Car, model year and market
+      placeholder: XC60 T5, 2020, Europe
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and photos
+      description: They help a lot. Hide anything private in them, such as addresses.
